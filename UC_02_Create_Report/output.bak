@@ -1,0 +1,102 @@
+Virtual User Script started at: 10.10.2025 21:53:43
+Starting action vuser_init.
+Web Turbo Replay of LoadRunner 2021.0.0 for Windows 10; build 430 (янв 05 2021 19:27:22)  	[MsgId: MMSG-26983]
+Run mode: HTML  	[MsgId: MMSG-26993]
+Replay user agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0  	[MsgId: MMSG-26988]
+Runtime Settings file: "C:\Users\artem\OneDrive\Документы\VuGen\Scripts\UC_02_Create_Report\\default.cfg"  	[MsgId: MMSG-27141]
+Ending action vuser_init.
+Running Vuser...
+Starting iteration 1.
+Maximum number of concurrent connections per server: 6  	[MsgId: MMSG-26989]
+Starting action Action.
+Action.c(24): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Action.c(24): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Action.c(26): web_add_auto_header("Sec-Fetch-Site") started  	[MsgId: MMSG-26355]
+Action.c(26): web_add_auto_header("Sec-Fetch-Site") was successful  	[MsgId: MMSG-26392]
+Action.c(29): web_add_auto_header("Sec-Fetch-Mode") started  	[MsgId: MMSG-26355]
+Action.c(29): web_add_auto_header("Sec-Fetch-Mode") was successful  	[MsgId: MMSG-26392]
+Action.c(32): web_add_auto_header("Sec-Fetch-Dest") started  	[MsgId: MMSG-26355]
+Action.c(32): web_add_auto_header("Sec-Fetch-Dest") was successful  	[MsgId: MMSG-26392]
+Action.c(35): web_add_header("Sec-Fetch-User") started  	[MsgId: MMSG-26355]
+Action.c(35): web_add_header("Sec-Fetch-User") was successful  	[MsgId: MMSG-26392]
+Action.c(38): web_add_header("Upgrade-Insecure-Requests") started  	[MsgId: MMSG-26355]
+Action.c(38): web_add_header("Upgrade-Insecure-Requests") was successful  	[MsgId: MMSG-26392]
+Action.c(41): web_add_header("sec-ch-ua") started  	[MsgId: MMSG-26355]
+Action.c(41): web_add_header("sec-ch-ua") was successful  	[MsgId: MMSG-26392]
+Action.c(44): web_add_header("sec-ch-ua-mobile") started  	[MsgId: MMSG-26355]
+Action.c(44): web_add_header("sec-ch-ua-mobile") was successful  	[MsgId: MMSG-26392]
+Action.c(47): web_add_header("sec-ch-ua-platform") started  	[MsgId: MMSG-26355]
+Action.c(47): web_add_header("sec-ch-ua-platform") was successful  	[MsgId: MMSG-26392]
+Action.c(52): Notify: Transaction "UC_02_Global_Transaction" started.
+Action.c(54): Notify: Transaction "UC_02_TR_01_login" started.
+Action.c(56): web_add_header("Origin") started  	[MsgId: MMSG-26355]
+Action.c(56): web_add_header("Origin") was successful  	[MsgId: MMSG-26392]
+Action.c(59): web_add_auto_header("Sec-Fetch-Dest") started  	[MsgId: MMSG-26355]
+Action.c(59): web_add_auto_header("Sec-Fetch-Dest") was successful  	[MsgId: MMSG-26392]
+Action.c(62): web_add_auto_header("Sec-Fetch-Mode") started  	[MsgId: MMSG-26355]
+Action.c(62): web_add_auto_header("Sec-Fetch-Mode") was successful  	[MsgId: MMSG-26392]
+Action.c(65): web_add_auto_header("Sec-Fetch-Site") started  	[MsgId: MMSG-26355]
+Action.c(65): web_add_auto_header("Sec-Fetch-Site") was successful  	[MsgId: MMSG-26392]
+Action.c(68): web_add_header("X-Client-Date") started  	[MsgId: MMSG-26355]
+Action.c(68): web_add_header("X-Client-Date") was successful  	[MsgId: MMSG-26392]
+Action.c(71): web_url("dev-boomq.pflb.ru") started  	[MsgId: MMSG-26355]
+Action.c(71): Found resource "https://dev-boomq.pflb.ru/static/js/main.cddf1824.js" in HTML "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26659]
+Action.c(71): Found resource "https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css" in HTML "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26659]
+Action.c(71): web_url("dev-boomq.pflb.ru") was successful, 3626187 body bytes, 835 header bytes  	[MsgId: MMSG-26386]
+Action.c(81): web_url("dev-boomq.pflb.ru_2") started  	[MsgId: MMSG-26355]
+Action.c(81): Redirecting "http://dev-boomq.pflb.ru/" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Action.c(81): To location "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26693]
+Action.c(81): Retrieving data from cache for "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26558]
+Action.c(81): Resource "https://dev-boomq.pflb.ru/static/js/main.cddf1824.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Action.c(81): Resource "https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Action.c(81): web_url("dev-boomq.pflb.ru_2") was successful, 169 body bytes, 201 header bytes  	[MsgId: MMSG-26386]
+Action.c(93): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+Action.c(93): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+Action.c(102): web_submit_data("login") started  	[MsgId: MMSG-26355]
+Action.c(102): web_submit_data("login") was successful, 0 body bytes, 1941 header bytes  	[MsgId: MMSG-26386]
+Action.c(117): web_add_auto_header("Authorization") started  	[MsgId: MMSG-26355]
+Action.c(117): Warning -26593: The header being added may cause unpredictable results when applied to all ensuing URLs. It is added anyway  	[MsgId: MWAR-26593]
+Action.c(117): web_add_auto_header("Authorization") highest severity level was "warning"  	[MsgId: MMSG-26391]
+Action.c(120): web_url("config.json") started  	[MsgId: MMSG-26355]
+Action.c(120): web_url("config.json") was successful, 285 body bytes, 267 header bytes  	[MsgId: MMSG-26386]
+Action.c(131): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(131): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(138): web_url("user") started  	[MsgId: MMSG-26355]
+Action.c(138): web_url("user") was successful, 171 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(148): web_url("modelSchema") started  	[MsgId: MMSG-26355]
+Action.c(148): web_url("modelSchema") was successful, 66848 body bytes, 427 header bytes  	[MsgId: MMSG-26386]
+Action.c(158): web_url("identityProvider") started  	[MsgId: MMSG-26355]
+Action.c(158): web_url("identityProvider") was successful, 2 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(168): web_url("team") started  	[MsgId: MMSG-26355]
+Action.c(168): web_url("team") was successful, 558 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(180): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+Action.c(180): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+Action.c(188): web_url("teamContext") started  	[MsgId: MMSG-26355]
+Action.c(188): web_url("teamContext") was successful, 291 body bytes, 2902 header bytes  	[MsgId: MMSG-26386]
+Action.c(198): web_url("testRunner") started  	[MsgId: MMSG-26355]
+Action.c(198): web_url("testRunner") was successful, 531 body bytes, 338 header bytes  	[MsgId: MMSG-26386]
+Action.c(210): web_add_auto_header("Authorization") started  	[MsgId: MMSG-26355]
+Action.c(210): Warning -26593: The header being added may cause unpredictable results when applied to all ensuing URLs. It is added anyway  	[MsgId: MWAR-26593]
+Action.c(210): web_add_auto_header("Authorization") highest severity level was "warning"  	[MsgId: MMSG-26391]
+Action.c(213): Notify: Transaction "UC_02_TR_01_login" ended with a "Pass" status (Duration: 10.5949 Wasted Time: 1.2665).
+Action.c(217): Notify: Transaction "UC_02_TR_02_go_reports" started.
+Action.c(219): web_add_header("Origin") started  	[MsgId: MMSG-26355]
+Action.c(219): web_add_header("Origin") was successful  	[MsgId: MMSG-26392]
+Action.c(223): web_custom_request("search") started  	[MsgId: MMSG-26355]
+Action.c(223): web_custom_request("search") was successful, 586 body bytes, 338 header bytes  	[MsgId: MMSG-26386]
+Action.c(236): Notify: Transaction "UC_02_TR_02_go_reports" ended with a "Pass" status (Duration: 0,1671 Wasted Time: 0,0128).
+Action.c(239): Notify: Transaction "UC_02_TR_03_Create_report" started.
+Action.c(241): web_url("test") started  	[MsgId: MMSG-26355]
+Action.c(241): web_url("test") was successful, 7291 body bytes, 427 header bytes  	[MsgId: MMSG-26386]
+Action.c(251): web_add_header("Origin") started  	[MsgId: MMSG-26355]
+Action.c(251): web_add_header("Origin") was successful  	[MsgId: MMSG-26392]
+Action.c(289): web_custom_request("report") started  	[MsgId: MMSG-26355]
+Action.c(289): web_custom_request("report") was successful, 272 body bytes, 338 header bytes  	[MsgId: MMSG-26386]
+Action.c(304): Notify: Transaction "UC_02_TR_03_Create_report" ended with a "Pass" status (Duration: 0,6277 Wasted Time: 0,0125).
+Action.c(305): Notify: Transaction "UC_02_Global_Transaction" ended with a "Pass" status (Duration: 11,4500 Wasted Time: 1,2918).
+Ending action Action.
+Ending iteration 1.
+Ending Vuser...
+Starting action vuser_end.
+Ending action vuser_end.
+Vuser Terminated.

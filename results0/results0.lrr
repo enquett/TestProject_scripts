@@ -1,0 +1,55 @@
+[Scenario]
+Product=LoadRunner Controller
+Version=2021.0.0.0
+Path=Scenario1
+Subject=
+Result_file=C:\Users\Efim\Documents\newScripts\results0\results0.lrr
+Description=
+ResultName=results0
+Time_Zone=-14400
+Start_time=1760124029
+Daylight_Bias=0
+Stop_time=1760130066
+
+[Configuration]
+Public_local=1
+Is_mix=1
+Is_runner_file=0
+Runner_file=
+
+[Running_mode]
+Start_reason=By command
+Stop_reason=By a user
+
+[Data Collection]
+FullData=1
+SummaryEnded=1
+
+[Scenario_summary]
+Scenario Type=Manual Scenario
+Goal Profile Name=Group schedule for: webhttphtml1
+Mode=Group Scheduling
+Scenario Duration=Unknown duration
+Load Behavior=Defined per scenario group
+
+[Groups_schedule]
+webhttphtml1=SG0;ST10_1E600;R600;SP10;
+uc_02_create_report=SG0;ST10_1E600;R600;SP10;
+uc_03_create_test=SG0;ST10_1E600;R600;SP10;
+uc_04_create_trand=SG0;ST10_1E600;R600;SP10;
+uc_05_test_running=SG0;ST10_1E600;R600;SP10;
+
+[Scripts]
+UC_05_Test_running=C:\Users\Efim\Documents\newScripts\UC_05_Test_running\UC_05_Test_running.usr
+UC_04_Create_trand=C:\Users\Efim\Documents\newScripts\UC_04_Create_trand\UC_04_Create_trand.usr
+UC_03_Create_test=C:\Users\Efim\Documents\newScripts\UC_03_Create_test\UC_03_Create_test.usr
+UC_02_Create_Report=C:\Users\Efim\Documents\newScripts\UC_02_Create_Report\UC_02_Create_Report.usr
+WebHttpHtml1_1=C:\Users\Efim\Documents\newScripts\UC_01_Registration\WebHttpHtml1.usr
+
+[Scripts_types]
+UC_05_Test_running=Multi+QTWeb
+UC_04_Create_trand=Multi+QTWeb
+UC_03_Create_test=Multi+QTWeb
+UC_02_Create_Report=Multi+QTWeb
+WebHttpHtml1_1=Multi+QTWeb
+

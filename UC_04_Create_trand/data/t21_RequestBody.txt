@@ -1,0 +1,5 @@
+"{\"projectId\":2553,\"chartProfileList\":[],\"tableProfileList\":[{\"slaTypeList\":[{\"fromDat"
+"e\":2,\"restrictionType\":\"ERROR_RATE\",\"targetType\":\"TEST\",\"toDate\":9,\"type\":\"GENER"
+"AL_SLA_TYPE\"},{\"fromDate\":21,\"restrictionType\":\"AVERAGE\",\"targetType\":\"TEST\",\"toDa"
+"te\":39,\"type\":\"GENERAL_SLA_TYPE\"}],\"valueType\":\"VALUE\"}],\"testFilterExpressionList\""
+":[{\"type\":\"TEST_ID_EXPRESSION\",\"testIdList\":[8275,8274]}]}"

@@ -1,0 +1,4 @@
+"{"projectId":2516,"chartProfileList":[{"slaTypeList":[{"fromDate":2,"restrictionType":"ERROR_R"
+"ATE","targetType":"TEST","toDate":9,"type":"GENERAL_SLA_TYPE"},{"fromDate":21,"restrictionType"
+"":"AVERAGE","targetType":"TEST","toDate":39,"type":"GENERAL_SLA_TYPE"}]}],"testFilterExpressio"
+"nList":[{"type":"TEST_ID_EXPRESSION","testIdList":[8212,8211]}]}"

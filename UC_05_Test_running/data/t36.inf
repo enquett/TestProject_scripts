@@ -1,0 +1,13 @@
+[t36]
+FileName1=t36_downloadLink.html
+URL1=https://dev-boomq.pflb.ru/project-srv/project/2543/version/3581/downloadLink
+Total=2
+ContentType=application/json
+SnapshotXmlFile=snapshot_36.xml
+RequestHeaderFile=t36_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t36_ResponseHeader.txt
+FileName2=t36_v_3581.html
+URL2=https://dev-boomq.pflb.ru/minio/boomq/boomq/teams/22/projects/2543/v_3581.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIOSFODNN7EXAMPLE/20250914/us-east-1/s3/aws4_request&X-Amz-Date=20250914T160204Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=79daab14e942fb457a52474c90678f3caa4262916be31e630f737184d53a76c8
+[ProtocolInfo]
+ProtocolId=QTWeb

@@ -1,0 +1,156 @@
+[
+    {
+        "actionName": "Action",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: dev-boomq.pflb.ru",
+                "infFile": "t1.inf",
+                "time": 1760204274664
+            },
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: dev-boomq.pflb.ru_2",
+                "infFile": "t2.inf",
+                "time": 1760204274713
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Submit Data: login",
+                "infFile": "t4.inf",
+                "time": 1760204274921
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Url: config.json",
+                "infFile": "t5.inf",
+                "time": 1760204274995
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Url: user",
+                "infFile": "t7.inf",
+                "time": 1760204275092
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: modelSchema",
+                "infFile": "t8.inf",
+                "time": 1760204275209
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: identityProvider",
+                "infFile": "t9.inf",
+                "time": 1760204275302
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Url: team",
+                "infFile": "t10.inf",
+                "time": 1760204275378
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: teamContext",
+                "infFile": "t12.inf",
+                "time": 1760204275486
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: slaReportProfile",
+                "infFile": "t13.inf",
+                "time": 1760204275623
+            },
+            {
+                "stepId": "STEP11",
+                "stepName": "Url: project",
+                "infFile": "t15.inf",
+                "time": 1760204275722
+            },
+            {
+                "stepId": "STEP12",
+                "stepName": "Url: test",
+                "infFile": "t19.inf",
+                "time": 1760204276132
+            },
+            {
+                "stepId": "STEP13",
+                "stepName": "Custom Request: slaTypeList",
+                "infFile": "t21.inf",
+                "time": 1760204276417
+            },
+            {
+                "stepId": "STEP14",
+                "stepName": "Custom Request: previewReport",
+                "infFile": "t22.inf",
+                "time": 1760204276565
+            },
+            {
+                "stepId": "STEP15",
+                "stepName": "Custom Request: previewReport_2",
+                "infFile": "t23.inf",
+                "time": 1760204276690
+            },
+            {
+                "stepId": "STEP16",
+                "stepName": "Custom Request: previewReport_3",
+                "infFile": "t24.inf",
+                "time": 1760204276800
+            },
+            {
+                "stepId": "STEP17",
+                "stepName": "Custom Request: previewReport_4",
+                "infFile": "t25.inf",
+                "time": 1760204276911
+            },
+            {
+                "stepId": "STEP18",
+                "stepName": "Custom Request: previewReport_5",
+                "infFile": "t26.inf",
+                "time": 1760204277018
+            },
+            {
+                "stepId": "STEP19",
+                "stepName": "Custom Request: previewReport_6",
+                "infFile": "t27.inf",
+                "time": 1760204277140
+            },
+            {
+                "stepId": "STEP20",
+                "stepName": "Custom Request: previewReport_7",
+                "infFile": "t28.inf",
+                "time": 1760204277293
+            },
+            {
+                "stepId": "STEP21",
+                "stepName": "Custom Request: slaReportProfile_2",
+                "infFile": "t29.inf",
+                "time": 1760204277748
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "UC_04_TR_01_login",
+                "rawStartTime": 1760204269125,
+                "rawEndTime": 1760204275515,
+                "thinkTime": 0.0,
+                "wastedTime": 1.577568531036377
+            },
+            {
+                "transactionName": "UC_04_TR_02_Trend",
+                "rawStartTime": 1760204275531,
+                "rawEndTime": 1760204277753,
+                "thinkTime": 0.0,
+                "wastedTime": 0.0968329906463623
+            },
+            {
+                "transactionName": "UC_04_Global_Transaction",
+                "rawStartTime": 1760204269110,
+                "rawEndTime": 1760204277768,
+                "thinkTime": 0.0,
+                "wastedTime": 1.6744015216827393
+            }
+        ]
+    }
+]

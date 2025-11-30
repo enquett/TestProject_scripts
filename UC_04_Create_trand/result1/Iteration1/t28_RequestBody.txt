@@ -1,0 +1,7 @@
+"{"projectId":2516,"chartProfileList":[],"tableProfileList":[{"slaTypeList":[{"fromDate":2,"res"
+"trictionType":"ERROR_RATE","targetType":"TEST","toDate":9,"type":"GENERAL_SLA_TYPE"},{"fromDat"
+"e":11,"restrictionType":"AVERAGE","targetType":"TRANSACTION","toDate":28,"type":"TRANSACTION_S"
+"LA_TYPE","threadGroupName":"Thread_group_ubximw","transactionName":"Transaction_zoolbg"},{"fro"
+"mDate":21,"restrictionType":"AVERAGE","targetType":"TEST","toDate":39,"type":"GENERAL_SLA_TYPE"
+""}],"valueType":"VALUE"}],"testFilterExpressionList":[{"type":"TEST_ID_EXPRESSION","testIdList"
+"":[8212,8211]}]}"

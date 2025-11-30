@@ -1,0 +1,18 @@
+[t14]
+FileName2=t1_1_main.css
+RawStepEndTime=1760121394728
+RequestBodyFile=t14_RequestBody.txt
+RawStepName=search
+ContentType=application/json
+URL1=https://dev-boomq.pflb.ru/report-srv/report/search
+URL2=https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css
+URL3=https://dev-boomq.pflb.ru/static/js/main.cddf1824.js
+ResponseHeaderFile=t14_ResponseHeader.txt
+SnapshotXmlFile=snapshot_11.xml
+RequestHeaderFile=t14_RequestHeader.txt
+SaveSnapshotResources=1
+RawStepStartTime=1760121394559
+Total=3
+StepName=Custom Request: search
+FileName1=t14.json
+FileName3=t1_0_main.UNK

@@ -1,0 +1,935 @@
+[API Trapper      ( cf0: e50)] Recording in 32-bit mode: C:\Program Files (x86)\Micro Focus\LoadRunner\Bin\HP.LR.ProxyRecorderStarter.exe
+[Network Analyzer (44b4:3e9c)] ------------------------------------------------------------------------------------------
+[Network Analyzer (44b4:3e9c)] Load Network Traffic Analyzers:
+[Network Analyzer (44b4:3e9c)]     Analyzer Module: WPLUS (value=)
+[Network Analyzer (44b4:3e9c)]     Analyzer Module: WebBase (value=GetHttpProtocolAnalyzer:api_http_filter.dll)
+[Network Analyzer (44b4:3e9c)]     + Network Analyzer: api_http_filter.dll @ GetHttpProtocolAnalyzer Loaded!
+[Network Analyzer (44b4:3e9c)]     + Interception Auditors: WinInetWplusInterceptionAudit:api_http_filter.dll
+[Network Analyzer (44b4:3e9c)]     Analyzer Module: QTWeb (value=GetWebSocketProtocolAnalyzer:WebSocketAnalyzer.dll)
+[Network Analyzer (44b4:3e9c)]     + Network Analyzer: WebSocketAnalyzer.dll @ GetWebSocketProtocolAnalyzer Loaded!
+[Network Analyzer (44b4:3e9c)]     Analyzer Module: local_server (value=)
+[Network Analyzer (44b4:3e9c)] ------------------------------------------------------------------------------------------
+[Proxy Recording  (44b4:3e9c)] Started proxy on port 8889 listening IP 192.168.0.103, 127.0.0.1, in synchronous mode
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58851
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58852
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58853
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58854
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58855
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58856
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58857
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58858
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58859
+[Proxy Recording.Error (44b4:39ec)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:39ec)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:5058)] Exception is caught while trying to connect to https://dev-boomq.pflb.ru:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:5058)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58866
+[Proxy Recording.Error (44b4:1fc8)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:1fc8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/authorize ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/authorize ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10 ...
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://edge.microsoft.com:443/identity/api/v3/msa ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10 ...
+[Proxy Recording  (44b4: ae8)] Received response of 273 header and 1489 body bytes from https://dev-boomq.pflb.ru:443/authorize
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Web Request      (44b4: ae8)] "GET https://dev-boomq.pflb.ru/authorize"   
+[Network Analyzer (44b4: ae8)]   (Sid:  1) Client -> Server @ : 700 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid:  1) Server -> Client : 290 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid:  1) Server -> Client : 1489 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: ae8)] Sent 1489 bytes to client @ 192.168.0.103:58857
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58885
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58886
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://edge.microsoft.com:443/identity/api/v3/msa ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  (44b4:52c8)] Received response of 316 header and 3199 body bytes from https://edge.microsoft.com:443/identity/api/v3/msa
+[Network Analyzer (44b4:52c8)]   (Sid:  2) Client -> Server @ : 805 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:52c8)] "POST https://edge.microsoft.com/identity/api/v3/msa"   
+[Network Analyzer (44b4:52c8)]   (Sid:  2) Client -> Server @ : 2298 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:52c8)]   (Sid:  2) Server -> Client : 333 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Received response of 477 header and 295 body bytes from https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10
+[Network Analyzer (44b4:52c8)]   (Sid:  2) Server -> Client : 3199 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:52c8)] Sent 3199 bytes to client @ 192.168.0.103:58855
+[Web Request      (44b4:3e28)] "GET https://edge.microsoft.com/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10"   
+[Network Analyzer (44b4:3e28)]   (Sid:  3) Client -> Server @ : 1017 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid:  3) Server -> Client : 494 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid:  3) Server -> Client : 295 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 295 bytes to client @ 192.168.0.103:58856
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58893
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  (44b4:2ea0)] Received response of 557 header and 10581 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  (44b4:2ea0)] Sent 10581 bytes to client @ 192.168.0.103:58853
+[Proxy Recording  (44b4:1a7c)] Received response of 1033 header and 109 body bytes from https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo
+[Network Analyzer (44b4:1a7c)]   (Sid:  4) Client -> Server @ : 642 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:1a7c)] "POST https://www.bing.com/api/shopping/v1/savings/rewards/rewardsUserInfo"   
+[Network Analyzer (44b4:1a7c)]   (Sid:  4) Client -> Server @ : 82 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid:  4) Server -> Client : 1050 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid:  4) Server -> Client : 109 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 109 bytes to client @ 192.168.0.103:58858
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58894
+[Proxy Recording  (44b4: fe4)] Received response of 557 header and 16957 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  (44b4: fe4)] Sent 16957 bytes to client @ 192.168.0.103:58859
+[Proxy Recording  (44b4:5058)] Trying to connect to https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js ...
+[Proxy Recording  (44b4:5058)] Trying to connect to https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css ...
+[Proxy Recording  (44b4:1fc8)] Received response of 261 header and 189344 body bytes from https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css
+[Web Request      (44b4:1fc8)] "GET https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css"   
+[Proxy Recording  (44b4:1428)] Trying to connect to https://www.bing.com:443/fd/auth/signin/v2?action=header ...
+[Proxy Recording  (44b4:1428)] Trying to connect to https://www.bing.com:443/fd/auth/signin/v2?action=header ...
+[Network Analyzer (44b4:1fc8)]   (Sid:  5) Client -> Server @ : 577 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid:  5) Server -> Client : 278 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid:  5) Server -> Client : 189344 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 189344 bytes to client @ 192.168.0.103:58885
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  (44b4:1428)] Received response of 3082 header and 0 body bytes from https://www.bing.com:443/fd/auth/signin/v2?action=header
+[Web Request      (44b4:1428)] "GET https://www.bing.com/fd/auth/signin/v2?action=header"   
+[Network Analyzer (44b4:1428)]   (Sid:  6) Client -> Server @ : 4229 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid:  6) Server -> Client : 3099 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1428)] Sent 0 bytes to client @ 192.168.0.103:58893
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  (44b4:39ec)] Received response of 251 header and 820 body bytes from https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3
+[Network Analyzer (44b4:39ec)]   (Sid:  7) Client -> Server @ : 647 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:39ec)] "POST https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3"   
+[Network Analyzer (44b4:39ec)]   (Sid:  7) Client -> Server @ : 1206 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid:  7) Server -> Client : 268 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid:  7) Server -> Client : 820 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 820 bytes to client @ 192.168.0.103:58866
+[Proxy Recording  (44b4:5058)] Received response of 292 header and 3435354 body bytes from https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js
+[Web Request      (44b4:5058)] "GET https://dev-boomq.pflb.ru/static/js/main.cddf1824.js"   
+[Network Analyzer (44b4:5058)]   (Sid:  8) Client -> Server @ : 561 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid:  8) Server -> Client : 309 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid:  8) Server -> Client : 3435354 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:5058)] Sent 3435354 bytes to client @ 192.168.0.103:58886
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58907
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58908
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58913
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58914
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58915
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58916
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58917
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58928
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58929
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58930
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58931
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff ...
+[Proxy Recording  (44b4:5058)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff ...
+[Proxy Recording  (44b4:1fc8)] Received response of 262 header and 1861 body bytes from https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg
+[Proxy Recording  (44b4:3e28)] Received response of 263 header and 8365 body bytes from https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg
+[Proxy Recording  (44b4:5058)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff ...
+[Web Request      (44b4:1fc8)] "GET https://dev-boomq.pflb.ru/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg"   
+[Network Analyzer (44b4:1fc8)]   (Sid:  9) Client -> Server @ : 652 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid:  9) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid:  9) Server -> Client : 1861 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 1861 bytes to client @ 192.168.0.103:58908
+[Web Request      (44b4:3e28)] "GET https://dev-boomq.pflb.ru/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg"   
+[Network Analyzer (44b4:3e28)]   (Sid: 10) Client -> Server @ : 649 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 10) Server -> Client : 280 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 10) Server -> Client : 8365 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 8365 bytes to client @ 192.168.0.103:58907
+[Proxy Recording  (44b4:39ec)] Received response of 262 header and 138900 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff
+[Web Request      (44b4:39ec)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff"   
+[Network Analyzer (44b4:39ec)]   (Sid: 11) Client -> Server @ : 638 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 11) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Received response of 262 header and 138232 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff
+[Network Analyzer (44b4:39ec)]   (Sid: 11) Server -> Client : 138900 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 138900 bytes to client @ 192.168.0.103:58914
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 12) Client -> Server @ : 642 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 12) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 12) Server -> Client : 138232 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 138232 bytes to client @ 192.168.0.103:58913
+[Proxy Recording  (44b4: ae8)] Received response of 262 header and 138600 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff
+[Web Request      (44b4: ae8)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff"   
+[Network Analyzer (44b4: ae8)]   (Sid: 13) Client -> Server @ : 641 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 13) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 13) Server -> Client : 138600 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: ae8)] Sent 138600 bytes to client @ 192.168.0.103:58916
+[Proxy Recording  (44b4:5058)] Received response of 262 header and 138516 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff
+[Web Request      (44b4:5058)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff"   
+[Network Analyzer (44b4:5058)]   (Sid: 14) Client -> Server @ : 640 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid: 14) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid: 14) Server -> Client : 138516 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:5058)] Sent 138516 bytes to client @ 192.168.0.103:58915
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58932
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58933
+[Proxy Recording  (44b4:2ea0)] Received response of 259 header and 310 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      (44b4:2ea0)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer (44b4:2ea0)]   (Sid: 15) Client -> Server @ : 492 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 15) Server -> Client : 276 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 15) Server -> Client : 310 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2ea0)] Sent 310 bytes to client @ 192.168.0.103:58917
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58934
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58936
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58937
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58938
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58940
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  (44b4:52c8)] Received response of 1033 header and 109 body bytes from https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo
+[Network Analyzer (44b4:52c8)]   (Sid: 16) Client -> Server @ : 618 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:52c8)] "POST https://www.bing.com/api/shopping/v1/savings/rewards/rewardsUserInfo"   
+[Network Analyzer (44b4:52c8)]   (Sid: 16) Client -> Server @ : 82 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:52c8)]   (Sid: 16) Server -> Client : 1050 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:52c8)]   (Sid: 16) Server -> Client : 109 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:52c8)] Sent 109 bytes to client @ 192.168.0.103:58894
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58941
+[Proxy Recording  (44b4:1428)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  (44b4:1428)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58948
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58949
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58950
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58951
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58952
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58953
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58954
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58955
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58956
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites ...
+[Proxy Recording.Error (44b4:37c8)] Exception is caught while trying to connect to https://substrate.office.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:37c8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4: fe4)] Received response of 389 header and 337 body bytes from https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites
+[Web Request      (44b4: fe4)] "GET https://xpaywalletcdn-prod.azureedge.net/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites"   
+[Network Analyzer (44b4: fe4)]   (Sid: 17) Client -> Server @ : 534 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 17) Server -> Client : 378 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 17) Server -> Client : 337 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: fe4)] Sent 337 bytes to client @ 192.168.0.103:58929
+[Proxy Recording  (44b4:1428)] Received response of 494 header and 670 body bytes from https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json
+[Web Request      (44b4:1428)] "GET https://xpaycdn-prod.azureedge.net/json/card-roaming/zipcode.json"   
+[Network Analyzer (44b4:1428)]   (Sid: 18) Client -> Server @ : 495 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 18) Server -> Client : 483 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 18) Server -> Client : 670 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1428)] Sent 670 bytes to client @ 192.168.0.103:58928
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58959
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58960
+[Proxy Recording.Error (44b4:1fc8)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:1a7c)] Exception is caught while trying to connect to https://dev-boomq.pflb.ru:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:1fc8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:5058)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4: ae8)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:1a7c)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:5058)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4: ae8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:2858)] Exception is caught while trying to connect to https://paymentinstruments.mp.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:2858)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:3e28)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:52c8)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:3e28)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:39ec)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:52c8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:39ec)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error (44b4:2ea0)] Exception is caught while trying to connect to https://clients2.google.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:2ea0)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/favicon.png ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/favicon.png ...
+[Proxy Recording  (44b4:1a7c)] Received response of 258 header and 1016 body bytes from https://dev-boomq.pflb.ru:443/favicon.png
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/favicon.png"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 19) Client -> Server @ : 606 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 19) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 19) Server -> Client : 1016 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 1016 bytes to client @ 192.168.0.103:58953
+[Proxy Recording  (44b4:2858)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  (44b4:1428)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s ...
+[Proxy Recording  (44b4:1428)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/extensionwebstorebase/v1/crx ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/extensionwebstorebase/v1/crx ...
+[Proxy Recording  (44b4:4858)] Trying to connect to https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc ...
+[Proxy Recording  (44b4:4858)] Trying to connect to https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist ...
+[Proxy Recording  (44b4:2858)] Received response of 1008 header and 418 body bytes from https://www.bing.com:443/api/shopping/v1/user/shoppingsettings
+[Web Request      (44b4:2858)] "GET https://www.bing.com/api/shopping/v1/user/shoppingsettings"   
+[Network Analyzer (44b4:2858)]   (Sid: 20) Client -> Server @ : 399 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 20) Server -> Client : 1025 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 20) Server -> Client : 418 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:5058)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4:2858)] Sent 418 bytes to client @ 192.168.0.103:58956
+[Proxy Recording  (44b4:5058)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4:1fc8)] Received response of 426 header and 0 body bytes from https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist
+[Web Request      (44b4:1fc8)] "GET https://edge.microsoft.com/abusiveadblocking/api/v1/blocklist"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 21) Client -> Server @ : 678 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 21) Server -> Client : 453 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 0 bytes to client @ 192.168.0.103:58952
+[Proxy Recording  (44b4:37c8)] Received response of 459 header and 161 body bytes from https://edge.microsoft.com:443/extensionwebstorebase/v1/crx
+[Network Analyzer (44b4:37c8)]   (Sid: 22) Client -> Server @ : 915 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:37c8)] "POST https://edge.microsoft.com/extensionwebstorebase/v1/crx"   
+[Network Analyzer (44b4:37c8)]   (Sid: 22) Client -> Server @ : 941 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 22) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 22) Server -> Client : 161 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 161 bytes to client @ 192.168.0.103:58949
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4:4858)] Received response of 572 header and 252 body bytes from https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc
+[Web Request      (44b4:4858)] "GET https://clients2.google.com/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc"   
+[Network Analyzer (44b4:4858)]   (Sid: 23) Client -> Server @ : 787 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:4858)]   (Sid: 23) Server -> Client : 561 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:4858)]   (Sid: 23) Server -> Client : 252 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:4858)] Sent 252 bytes to client @ 192.168.0.103:58948
+[Proxy Recording  (44b4:5058)] Received response of 557 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Web Request      (44b4:5058)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer (44b4:5058)]   (Sid: 24) Client -> Server @ : 2043 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid: 24) Server -> Client : 546 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:5058)]   (Sid: 24) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:5058)] Sent 1714 bytes to client @ 192.168.0.103:58954
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58989
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  (44b4:52c8)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording  (44b4: fe4)] Received response of 1317 header and 4382 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      (44b4: fe4)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer (44b4: fe4)]   (Sid: 25) Client -> Server @ : 1972 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 25) Server -> Client : 1306 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 25) Server -> Client : 4382 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: fe4)] Sent 4382 bytes to client @ 192.168.0.103:58950
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58994
+[Proxy Recording  (44b4: ae8)] Received response of 691 header and 671939 body bytes from https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json
+[Web Request      (44b4: ae8)] "GET https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json"   
+[Network Analyzer (44b4: ae8)]   (Sid: 26) Client -> Server @ : 411 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 26) Server -> Client : 708 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 26) Server -> Client : 671939 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: ae8)] Sent 671939 bytes to client @ 192.168.0.103:58955
+[Proxy Recording.Error (44b4:1fc8)] Failed to connect to server https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens.
+Message=ProtocolError, status=Удаленный сервер возвратил ошибку: (403) Запрещено.
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:1fc8)] Checking if server request client certificate...
+
+[Proxy Recording.Error (44b4:1fc8)] Checking for client cert request**********
+[Proxy Recording  (44b4:52c8)] Received response of 558 header and 993 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Network Analyzer (44b4:52c8)]   (Sid: 27) Client -> Server @ : 2950 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:52c8)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer (44b4:52c8)]   (Sid: 27) Client -> Server @ : 360 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:52c8)]   (Sid: 27) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:52c8)]   (Sid: 27) Server -> Client : 993 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:52c8)] Sent 993 bytes to client @ 192.168.0.103:58960
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59001
+[Proxy Recording  (44b4:1428)] Received response of 794 header and 418 body bytes from https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s
+[Web Request      (44b4:1428)] "GET https://www.bing.com/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s"   
+[Network Analyzer (44b4:1428)]   (Sid: 28) Client -> Server @ : 703 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 28) Server -> Client : 811 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 28) Server -> Client : 418 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1428)] Sent 418 bytes to client @ 192.168.0.103:58951
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  (44b4:39ec)] Received response of 1316 header and 4382 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      (44b4:39ec)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer (44b4:39ec)]   (Sid: 29) Client -> Server @ : 1948 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 29) Server -> Client : 1305 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 29) Server -> Client : 4382 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 4382 bytes to client @ 192.168.0.103:58994
+[Proxy Recording  (44b4:2858)] Received response of 558 header and 104 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Network Analyzer (44b4:2858)]   (Sid: 30) Client -> Server @ : 2951 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:2858)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer (44b4:2858)]   (Sid: 30) Client -> Server @ : 1143 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 30) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 30) Server -> Client : 104 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2858)] Sent 104 bytes to client @ 192.168.0.103:59001
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:60840
+[Proxy Recording  (44b4:1fc8)] Received response of 235 header and 1484 body bytes from https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens
+[Web Request      (44b4:1fc8)] "GET https://paymentinstruments.mp.microsoft.com/v7.0/users/me/networktokens/tokens"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 31) Client -> Server @ : 2067 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 31) Server -> Client : 259 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 31) Server -> Client : 1484 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 1484 bytes to client @ 192.168.0.103:58989
+[User action                 ] StartTransactionEvent UC_01_TR_01_main_page [Proxy Recording  (44b4:4858)] Trying to connect to https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings ...
+[Proxy Recording  (44b4:4858)] Trying to connect to https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings ...
+[Proxy Recording  (44b4:4858)] Received response of 573 header and 377 body bytes from https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings
+[Web Request      (44b4:4858)] "GET https://graph.microsoft.com/beta/me/settings/regionalAndLanguageSettings"   
+[Network Analyzer (44b4:4858)]   (Sid: 32) Client -> Server @ : 1993 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:4858)]   (Sid: 32) Server -> Client : 562 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:4858)]   (Sid: 32) Server -> Client : 377 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:4858)] Sent 377 bytes to client @ 192.168.0.103:60840
+[User action                 ] EndTransactionEvent UC_01_TR_01_main_page [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59647
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59648
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59649
+[Proxy Recording  (44b4:2858)] Trying to connect to https://substrate.office.com:443/imageb2/v1.0/me/image/$value ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://substrate.office.com:443/imageb2/v1.0/me/image/$value ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  (44b4:2858)] Received response of 1312 header and 33600 body bytes from https://substrate.office.com:443/imageb2/v1.0/me/image/$value
+[Web Request      (44b4:2858)] "GET https://substrate.office.com/imageb2/v1.0/me/image/$value"   
+[Network Analyzer (44b4:2858)]   (Sid: 33) Client -> Server @ : 1856 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 33) Server -> Client : 1329 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 33) Server -> Client : 33600 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2858)] Sent 33600 bytes to client @ 192.168.0.103:59649
+[Proxy Recording  (44b4:39ec)] Received response of 1316 header and 4382 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      (44b4:39ec)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer (44b4:39ec)]   (Sid: 34) Client -> Server @ : 1948 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 34) Server -> Client : 1305 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 34) Server -> Client : 4382 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 4382 bytes to client @ 192.168.0.103:59648
+[User action                 ] StartTransactionEvent UC_01_TR_02_login [Proxy Recording  (44b4:1428)] Trying to connect to https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json ...
+[Proxy Recording  (44b4:1428)] Trying to connect to https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json ...
+[Proxy Recording  (44b4:1428)] Received response of 712 header and 101 body bytes from https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json
+[Web Request      (44b4:1428)] "GET https://edge-consumer-static.azureedge.net/mouse-gesture/config.json"   
+[Network Analyzer (44b4:1428)]   (Sid: 35) Client -> Server @ : 432 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 35) Server -> Client : 729 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1428)]   (Sid: 35) Server -> Client : 101 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1428)] Sent 101 bytes to client @ 192.168.0.103:59647
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59662
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://worldtimeapi.org:443/api/ip ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://worldtimeapi.org:443/api/ip ...
+[Proxy Recording.Error (44b4:3e28)] Failed to connect to server https://worldtimeapi.org:443/api/ip.
+Message=SendFailure, status=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59669
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/login ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/login ...
+[Proxy Recording  (44b4:2ea0)] Received response of 1890 header and 0 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/login
+[Network Analyzer (44b4:2ea0)]   (Sid: 36) Client -> Server @ : 727 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:2ea0)] "POST https://dev-boomq.pflb.ru/auth-srv/login"   
+[Network Analyzer (44b4:2ea0)]   (Sid: 36) Client -> Server @ : 364 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 36) Server -> Client : 1905 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2ea0)] Sent 0 bytes to client @ 192.168.0.103:59669
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59672
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59673
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59674
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59681
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/config.json ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/config.json ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg ...
+[Proxy Recording  (44b4:1fc8)] Received response of 264 header and 285 body bytes from https://dev-boomq.pflb.ru:443/config.json
+[Web Request      (44b4:1fc8)] "GET https://dev-boomq.pflb.ru/config.json"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 37) Client -> Server @ : 2000 bytes (SSL)(Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Received response of 262 header and 4045 body bytes from https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg
+[Network Analyzer (44b4:1fc8)]   (Sid: 37) Server -> Client : 281 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 37) Server -> Client : 285 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 285 bytes to client @ 192.168.0.103:59672
+[Web Request      (44b4:3e28)] "GET https://dev-boomq.pflb.ru/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg"   
+[Network Analyzer (44b4:3e28)]   (Sid: 38) Client -> Server @ : 1378 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 38) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 38) Server -> Client : 4045 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 4045 bytes to client @ 192.168.0.103:59681
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59684
+[Proxy Recording  (44b4:1a7c)] Received response of 438 header and 66848 body bytes from https://dev-boomq.pflb.ru:443/project-srv/modelSchema
+[Proxy Recording  (44b4: fe4)] Received response of 475 header and 166 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/user
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/project-srv/modelSchema"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 39) Client -> Server @ : 2012 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 39) Server -> Client : 425 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 39) Server -> Client : 66848 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 66848 bytes to client @ 192.168.0.103:59673
+[Web Request      (44b4: fe4)] "GET https://dev-boomq.pflb.ru/auth-srv/user"   
+[Network Analyzer (44b4: fe4)]   (Sid: 40) Client -> Server @ : 2002 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 40) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 40) Server -> Client : 166 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: fe4)] Sent 166 bytes to client @ 192.168.0.103:59674
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59685
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Proxy Recording  (44b4:1fc8)] Received response of 475 header and 2 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/identityProvider
+[Web Request      (44b4:1fc8)] "GET https://dev-boomq.pflb.ru/auth-srv/identityProvider"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 41) Client -> Server @ : 2014 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 41) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 41) Server -> Client : 2 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 2 bytes to client @ 192.168.0.103:59685
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59688
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?size=2 ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?size=2 ...
+[Proxy Recording  (44b4:2ea0)] Received response of 475 header and 581 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team?size=2
+[Web Request      (44b4:2ea0)] "GET https://dev-boomq.pflb.ru/auth-srv/team?size=2"   
+[Network Analyzer (44b4:2ea0)]   (Sid: 42) Client -> Server @ : 2009 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 42) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 42) Server -> Client : 581 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2ea0)] Sent 581 bytes to client @ 192.168.0.103:59688
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59691
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:37c8)] Received response of 2957 header and 316 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22
+[Web Request      (44b4:37c8)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember/teamContext?teamId=22"   
+[Network Analyzer (44b4:37c8)]   (Sid: 43) Client -> Server @ : 2030 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 43) Server -> Client : 2944 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 43) Server -> Client : 316 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 316 bytes to client @ 192.168.0.103:59691
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59694
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59697
+[Proxy Recording  (44b4: ae8)] Received response of 363 header and 531 body bytes from https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc
+[Web Request      (44b4: ae8)] "GET https://dev-boomq.pflb.ru/test-runner-srv/testRunner?sort=id,desc"   
+[Network Analyzer (44b4: ae8)]   (Sid: 44) Client -> Server @ : 2545 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 44) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 44) Server -> Client : 531 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: ae8)] Sent 531 bytes to client @ 192.168.0.103:59694
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:1fc8)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      (44b4:1fc8)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 45) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 45) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 45) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 20 bytes to client @ 192.168.0.103:59697
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59700
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59701
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[User action                 ] EndTransactionEvent UC_01_TR_02_login [User action                 ] Pausing...  [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59712
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59713
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:m9QAA8n05JyTpvgHZrlQxVv8V9lh_K44XmBtyXyu4MI&cup2hreq=7fba6a197d51a76513ecb94759dceff7bc7f6eed7f5e3fab49534553a2b89934 ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:m9QAA8n05JyTpvgHZrlQxVv8V9lh_K44XmBtyXyu4MI&cup2hreq=7fba6a197d51a76513ecb94759dceff7bc7f6eed7f5e3fab49534553a2b89934 ...
+[Proxy Recording  (44b4:3e28)] Received response of 908 header and 2560 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:m9QAA8n05JyTpvgHZrlQxVv8V9lh_K44XmBtyXyu4MI&cup2hreq=7fba6a197d51a76513ecb94759dceff7bc7f6eed7f5e3fab49534553a2b89934
+[Web Request      (44b4:3e28)] "POST https://edge.microsoft.com/componentupdater/api/v1/update?cup2key=7:m9QAA8n05JyTpvgHZrlQxVv8V9lh_K44XmBtyXyu4MI&cup2hreq=7fba6a197d51a76513ecb94759dceff7bc7f6eed7f5e3fab49534553a2b89934"
+[Network Analyzer (44b4:3e28)]   (Sid: 46) Client -> Server @ : 1887 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 46) Client -> Server @ : 14467 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 46) Server -> Client : 925 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 46) Server -> Client : 2560 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 2560 bytes to client @ 192.168.0.103:59713
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59718
+[Proxy Recording  (44b4:37c8)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86061e48-63b3-483f-8dac-609df0cbb238?P1=1757968896&P2=404&P3=2&P4=BqReBlv%2fxHqmhuDN%2bc6pKjB7w%2b4hjvEM90BmwkZSWqYsYyfo2SngbB0m9%2b8KT01izmvvW1WX2Td2nNtQ4TEsQg%3d%3d ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86061e48-63b3-483f-8dac-609df0cbb238?P1=1757968896&P2=404&P3=2&P4=BqReBlv%2fxHqmhuDN%2bc6pKjB7w%2b4hjvEM90BmwkZSWqYsYyfo2SngbB0m9%2b8KT01izmvvW1WX2Td2nNtQ4TEsQg%3d%3d ...
+[Proxy Recording  (44b4:37c8)] Received response of 572 header and 0 body bytes from http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/86061e48-63b3-483f-8dac-609df0cbb238?P1=1757968896&P2=404&P3=2&P4=BqReBlv%2fxHqmhuDN%2bc6pKjB7w%2b4hjvEM90BmwkZSWqYsYyfo2SngbB0m9%2b8KT01izmvvW1WX2Td2nNtQ4TEsQg%3d%3d
+[Proxy Recording  (44b4:37c8)] Sent 0 bytes to client @ 192.168.0.103:59718
+[Proxy Recording.Error (44b4:39ec)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording.Error (44b4:2858)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json ...
+[Proxy Recording  (44b4:2ea0)] Received response of 523 header and 0 body bytes from https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json
+[Web Request      (44b4:2ea0)] "HEAD https://static.edge.microsoftapp.net/default/cloud_config_observers.json"   
+[Network Analyzer (44b4:2ea0)]   (Sid: 47) Client -> Server @ : 440 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 47) Server -> Client : 540 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2ea0)] Sent 0 bytes to client @ 192.168.0.103:59712
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59723
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Received response of 459 header and 611 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update
+[Network Analyzer (44b4:37c8)]   (Sid: 48) Client -> Server @ : 653 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:37c8)] "POST https://edge.microsoft.com/componentupdater/api/v1/update"   
+[Network Analyzer (44b4:37c8)]   (Sid: 48) Client -> Server @ : 1341 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 48) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 48) Server -> Client : 611 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 611 bytes to client @ 192.168.0.103:59723
+[User action                 ] StartTransactionEvent UC_01_TR_03_group [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59726
+[Proxy Recording  (44b4:2858)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f61a37a0-3c40-4a08-8d4e-2e125757e4ce?P1=1758195204&P2=404&P3=2&P4=CqoHG5Uy7esYvS3KQ3uUP7Bv8OW%2fVRB5VqE40BrVuelINPNyJdjUMHvbIRiBpJc6qObMmo3HjvKULaTP2jCwsQ%3d%3d ...
+[Proxy Recording  (44b4:2858)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f61a37a0-3c40-4a08-8d4e-2e125757e4ce?P1=1758195204&P2=404&P3=2&P4=CqoHG5Uy7esYvS3KQ3uUP7Bv8OW%2fVRB5VqE40BrVuelINPNyJdjUMHvbIRiBpJc6qObMmo3HjvKULaTP2jCwsQ%3d%3d ...
+[Proxy Recording  (44b4:2858)] Received response of 591 header and 0 body bytes from http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/f61a37a0-3c40-4a08-8d4e-2e125757e4ce?P1=1758195204&P2=404&P3=2&P4=CqoHG5Uy7esYvS3KQ3uUP7Bv8OW%2fVRB5VqE40BrVuelINPNyJdjUMHvbIRiBpJc6qObMmo3HjvKULaTP2jCwsQ%3d%3d
+[Proxy Recording  (44b4:2858)] Sent 0 bytes to client @ 192.168.0.103:59726
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59727
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?page=0&size=6 ...
+[Proxy Recording  (44b4:2ea0)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?page=0&size=6 ...
+[Proxy Recording  (44b4:2ea0)] Received response of 475 header and 581 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team?page=0&size=6
+[Web Request      (44b4:2ea0)] "GET https://dev-boomq.pflb.ru/auth-srv/team?page=0&size=6"   
+[Network Analyzer (44b4:2ea0)]   (Sid: 49) Client -> Server @ : 2530 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 49) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2ea0)]   (Sid: 49) Server -> Client : 581 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2ea0)] Sent 581 bytes to client @ 192.168.0.103:59727
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59732
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Proxy Recording  (44b4:37c8)] Received response of 475 header and 267 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team/22
+[Web Request      (44b4:37c8)] "GET https://dev-boomq.pflb.ru/auth-srv/team/22"   
+[Network Analyzer (44b4:37c8)]   (Sid: 50) Client -> Server @ : 2522 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 50) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 50) Server -> Client : 267 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 267 bytes to client @ 192.168.0.103:59732
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59735
+[Proxy Recording  (44b4:2858)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5 ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5 ...
+[Proxy Recording  (44b4:2858)] Received response of 475 header and 881 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59738
+[Web Request      (44b4:2858)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember?teamId=22&page=0&size=5"   
+[Network Analyzer (44b4:2858)]   (Sid: 51) Client -> Server @ : 3782 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 51) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 51) Server -> Client : 881 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2858)] Sent 881 bytes to client @ 192.168.0.103:59735
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59739
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/4848501405445292258?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/4848501405445292258?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59744
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4: fe4)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/4848501405445292258?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      (44b4: fe4)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/4848501405445292258?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer (44b4: fe4)]   (Sid: 52) Client -> Server @ : 492 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 52) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 52) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: fe4)] Sent 20 bytes to client @ 192.168.0.103:59738
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Received response of 459 header and 537 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update
+[Network Analyzer (44b4:37c8)]   (Sid: 53) Client -> Server @ : 653 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:37c8)] "POST https://edge.microsoft.com/componentupdater/api/v1/update"   
+[Network Analyzer (44b4:37c8)]   (Sid: 53) Client -> Server @ : 1209 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 53) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 53) Server -> Client : 537 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 537 bytes to client @ 192.168.0.103:59744
+[Proxy Recording  (44b4:39ec)] Received response of 557 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Web Request      (44b4:39ec)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer (44b4:39ec)]   (Sid: 54) Client -> Server @ : 2019 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 54) Server -> Client : 546 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 54) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 1714 bytes to client @ 192.168.0.103:59739
+[Proxy Recording.Error (44b4: ae8)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording.Error (44b4:1428)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/version.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[User action                 ] EndTransactionEvent UC_01_TR_03_group [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59751
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ae3cab6-6353-4e8d-a241-6eb9f2e81e61?P1=1758009858&P2=404&P3=2&P4=bDXT%2flBFQ45ERPJDJsuhYpC87vkI3LTGlPM7v9%2fryElySC4%2fl4Wputlxlkio0AkR5XDGQczy2LfVA%2foCendY5w%3d%3d ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ae3cab6-6353-4e8d-a241-6eb9f2e81e61?P1=1758009858&P2=404&P3=2&P4=bDXT%2flBFQ45ERPJDJsuhYpC87vkI3LTGlPM7v9%2fryElySC4%2fl4Wputlxlkio0AkR5XDGQczy2LfVA%2foCendY5w%3d%3d ...
+[Proxy Recording  (44b4: fe4)] Received response of 573 header and 0 body bytes from http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/6ae3cab6-6353-4e8d-a241-6eb9f2e81e61?P1=1758009858&P2=404&P3=2&P4=bDXT%2flBFQ45ERPJDJsuhYpC87vkI3LTGlPM7v9%2fryElySC4%2fl4Wputlxlkio0AkR5XDGQczy2LfVA%2foCendY5w%3d%3d
+[Proxy Recording  (44b4: fe4)] Sent 0 bytes to client @ 192.168.0.103:59751
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59752
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:37c8)] Received response of 459 header and 538 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update
+[Network Analyzer (44b4:37c8)]   (Sid: 55) Client -> Server @ : 653 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:37c8)] "POST https://edge.microsoft.com/componentupdater/api/v1/update"   
+[Network Analyzer (44b4:37c8)]   (Sid: 55) Client -> Server @ : 1215 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 55) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 55) Server -> Client : 538 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 538 bytes to client @ 192.168.0.103:59752
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59755
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[User action                 ] StartTransactionEvent UC_01_TR_04_add_user [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59760
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59761
+[Proxy Recording  (44b4:2858)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-9204246889174647057?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-9204246889174647057?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59766
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/272a2c17-8436-4633-9208-7be08a3dde15?P1=1758183907&P2=404&P3=2&P4=EyNaEQ%2fUn8y9IfRFr7Jcw%2fJT6YMalBItaiVPrhRc1jI1ScdEfDiKczje8P5VaWOMIKDBvtlFvOjtzkyOnbDbgg%3d%3d ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/272a2c17-8436-4633-9208-7be08a3dde15?P1=1758183907&P2=404&P3=2&P4=EyNaEQ%2fUn8y9IfRFr7Jcw%2fJT6YMalBItaiVPrhRc1jI1ScdEfDiKczje8P5VaWOMIKDBvtlFvOjtzkyOnbDbgg%3d%3d ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/aiSuggestions?useMultilingual=true ...
+[Proxy Recording  (44b4:2858)] Received response of 259 header and 353 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-9204246889174647057?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Proxy Recording  (44b4:3e28)] Received response of 591 header and 0 body bytes from http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/272a2c17-8436-4633-9208-7be08a3dde15?P1=1758183907&P2=404&P3=2&P4=EyNaEQ%2fUn8y9IfRFr7Jcw%2fJT6YMalBItaiVPrhRc1jI1ScdEfDiKczje8P5VaWOMIKDBvtlFvOjtzkyOnbDbgg%3d%3d
+[Web Request      (44b4:2858)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-9204246889174647057?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer (44b4:2858)]   (Sid: 56) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 56) Server -> Client : 276 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 56) Server -> Client : 353 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2858)] Sent 353 bytes to client @ 192.168.0.103:59760
+[Proxy Recording  (44b4:3e28)] Sent 0 bytes to client @ 192.168.0.103:59766
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/aiSuggestions?useMultilingual=true ...
+[Proxy Recording  (44b4:1a7c)] Received response of 296 header and 56 body bytes from https://edge.microsoft.com:443/autofillservice/core/aiSuggestions?useMultilingual=true
+[Network Analyzer (44b4:1a7c)]   (Sid: 57) Client -> Server @ : 447 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:1a7c)] "POST https://edge.microsoft.com/autofillservice/core/aiSuggestions?useMultilingual=true"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 57) Client -> Server @ : 790 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 57) Server -> Client : 313 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 57) Server -> Client : 56 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 56 bytes to client @ 192.168.0.103:59761
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59769
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4:1fc8)] Received response of 459 header and 544 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update
+[Network Analyzer (44b4:1fc8)]   (Sid: 58) Client -> Server @ : 653 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:1fc8)] "POST https://edge.microsoft.com/componentupdater/api/v1/update"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 58) Client -> Server @ : 1226 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 58) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 58) Server -> Client : 544 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 544 bytes to client @ 192.168.0.103:59769
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59774
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59775
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error (44b4: fe4)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:3e28)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  (44b4:3e28)] Sent 22 bytes to client @ 192.168.0.103:59775
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:59778
+[Proxy Recording.Error (44b4:2858)] Exception is caught while trying to connect to https://docs.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63621
+[Proxy Recording.Error (44b4:2858)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63625
+[Proxy Recording  (44b4:37c8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error (44b4:37c8)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18425&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=wz79o0ozmfnn&t=1 ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18425&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=wz79o0ozmfnn&t=1 ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63630
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22 ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22 ...
+[Proxy Recording  (44b4: ae8)] Received response of 475 header and 426 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22
+[Network Analyzer (44b4: ae8)]   (Sid: 59) Client -> Server @ : 3856 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4: ae8)] "POST https://dev-boomq.pflb.ru/auth-srv/teamMember?teamId=22"   
+[Network Analyzer (44b4: ae8)]   (Sid: 59) Client -> Server @ : 90 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 59) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: ae8)]   (Sid: 59) Server -> Client : 426 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: ae8)] Sent 426 bytes to client @ 192.168.0.103:63630
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63633
+[Proxy Recording  (44b4:2858)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5 ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5 ...
+[Proxy Recording  (44b4:2858)] Received response of 475 header and 1306 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22&page=0&size=5
+[Web Request      (44b4:2858)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember?teamId=22&page=0&size=5"   
+[Network Analyzer (44b4:2858)]   (Sid: 60) Client -> Server @ : 3782 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 60) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2858)]   (Sid: 60) Server -> Client : 1306 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2858)] Sent 1306 bytes to client @ 192.168.0.103:63633
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63636
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63637
+[Proxy Recording.Error (44b4:37c8)] Exception is caught while trying to connect to https://waa-pa.clients6.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error (44b4:37c8)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63638
+[Proxy Recording.Error (44b4:1a7c)] Exception is caught while trying to connect to https://play.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63639
+[Proxy Recording.Error (44b4:1a7c)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:2858)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping ...
+[Proxy Recording  (44b4:2858)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping ...
+[Proxy Recording  (44b4:2858)] Received response of 1082 header and 131 body bytes from https://play.google.com:443/log?format=json&hasfast=true&authuser=0
+[Proxy Recording  (44b4:2858)] Sent 131 bytes to client @ 192.168.0.103:63639
+[Proxy Recording  (44b4: fe4)] Received response of 1789 header and 22 body bytes from https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping
+[Proxy Recording  (44b4: fe4)] Sent 22 bytes to client @ 192.168.0.103:63638
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63650
+[Proxy Recording  (44b4:1fc8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63651
+[Proxy Recording  (44b4: ae8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4: ae8)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error (44b4:1fc8)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording.Error (44b4: ae8)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63652
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63653
+[Proxy Recording  (44b4:1a7c)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  (44b4: fe4)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  (44b4: fe4)] Sent 22 bytes to client @ 192.168.0.103:63652
+[Proxy Recording  (44b4:1a7c)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  (44b4:1a7c)] Sent 22 bytes to client @ 192.168.0.103:63653
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63656
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9f0c4a98-8134-43ba-9cb5-0824f26b52c2?P1=1758154826&P2=404&P3=2&P4=lqB2Jy1dHClFR4m%2fZT8jwbKZ6qPFHx8IQ5PPX6qFVk8nsesyh%2fsgmUfuYoFkYnQjkr3rGu08fQbel%2fJAfsz4RA%3d%3d ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9f0c4a98-8134-43ba-9cb5-0824f26b52c2?P1=1758154826&P2=404&P3=2&P4=lqB2Jy1dHClFR4m%2fZT8jwbKZ6qPFHx8IQ5PPX6qFVk8nsesyh%2fsgmUfuYoFkYnQjkr3rGu08fQbel%2fJAfsz4RA%3d%3d ...
+[Proxy Recording  (44b4:3e28)] Received response of 592 header and 0 body bytes from http://msedge.b.tlu.dl.delivery.mp.microsoft.com/filestreamingservice/files/9f0c4a98-8134-43ba-9cb5-0824f26b52c2?P1=1758154826&P2=404&P3=2&P4=lqB2Jy1dHClFR4m%2fZT8jwbKZ6qPFHx8IQ5PPX6qFVk8nsesyh%2fsgmUfuYoFkYnQjkr3rGu08fQbel%2fJAfsz4RA%3d%3d
+[Proxy Recording  (44b4:3e28)] Sent 0 bytes to client @ 192.168.0.103:63656
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63657
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team ...
+[Proxy Recording  (44b4:37c8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team ...
+[Proxy Recording  (44b4:37c8)] Received response of 475 header and 267 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team
+[Network Analyzer (44b4:37c8)]   (Sid: 61) Client -> Server @ : 2659 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:37c8)] "PUT https://dev-boomq.pflb.ru/auth-srv/team"   
+[Network Analyzer (44b4:37c8)]   (Sid: 61) Client -> Server @ : 800 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 61) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:37c8)]   (Sid: 61) Server -> Client : 267 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:37c8)] Sent 267 bytes to client @ 192.168.0.103:63657
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63660
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:1fc8)] Received response of 2957 header and 316 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22
+[Web Request      (44b4:1fc8)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember/teamContext?teamId=22"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 62) Client -> Server @ : 3780 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 62) Server -> Client : 2944 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 62) Server -> Client : 316 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 316 bytes to client @ 192.168.0.103:63660
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:63663
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4: fe4)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update ...
+[Proxy Recording  (44b4: fe4)] Received response of 459 header and 539 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update
+[Network Analyzer (44b4: fe4)]   (Sid: 63) Client -> Server @ : 653 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4: fe4)] "POST https://edge.microsoft.com/componentupdater/api/v1/update"   
+[Network Analyzer (44b4: fe4)]   (Sid: 63) Client -> Server @ : 1213 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 63) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4: fe4)]   (Sid: 63) Server -> Client : 539 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4: fe4)] Sent 539 bytes to client @ 192.168.0.103:63663
+[User action                 ] EndTransactionEvent UC_01_TR_04_add_user [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58862
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NjQ3MTA1NjE1OCIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NjQ3MTA1NjE1OCIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  (44b4:3e28)] Received response of 308 header and 507 body bytes from https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NjQ3MTA1NjE1OCIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362
+[Web Request      (44b4:3e28)] "GET https://edge.microsoft.com/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NjQ3MTA1NjE1OCIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362"   
+[Network Analyzer (44b4:3e28)]   (Sid: 64) Client -> Server @ : 751 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 64) Server -> Client : 297 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 64) Server -> Client : 507 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 507 bytes to client @ 192.168.0.103:58862
+[User action                 ] StartTransactionEvent UC_01_TR_05_create_pass [Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58865
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22 ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22 ...
+[Proxy Recording  (44b4:1fc8)] Received response of 475 header and 426 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember?teamId=22
+[Network Analyzer (44b4:1fc8)]   (Sid: 65) Client -> Server @ : 3856 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:1fc8)] "PUT https://dev-boomq.pflb.ru/auth-srv/teamMember?teamId=22"   
+[Network Analyzer (44b4:1fc8)]   (Sid: 65) Client -> Server @ : 158 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 65) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1fc8)]   (Sid: 65) Server -> Client : 426 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1fc8)] Sent 426 bytes to client @ 192.168.0.103:58865
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58868
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58869
+[Proxy Recording.Error (44b4:1a7c)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58870
+[Proxy Recording.Error (44b4:3e28)] Exception is caught while trying to connect to https://ssl.gstatic.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58871
+[Proxy Recording.Error (44b4:3e28)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18470&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=5bpc8spdco65&t=2 ...
+[Proxy Recording  (44b4:1fc8)] Trying to connect to https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18470&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=5bpc8spdco65&t=2 ...
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=f63eobxy1kj ...
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=f63eobxy1kj ...
+[Proxy Recording  (44b4:2e44)] Received response of 740 header and 43 body bytes from https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=f63eobxy1kj
+[Proxy Recording  (44b4:2e44)] Sent 43 bytes to client @ 192.168.0.103:58871
+[Proxy Recording  (44b4:39ec)] Received response of 2284 header and 56 body bytes from https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18425&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=wz79o0ozmfnn&t=1
+[Proxy Recording.Error (44b4:39ec)] Exception is caught while sending data to https://docs.google.com:443/spreadsheets/d/1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4/bind?id=1LE9J2o2PX02GuJHObFkfKzlhGiWpBMhFUREFVL7QBG4&sid=583f3d08a8f1c898&token=AC4w5Vho8H8iAA5wVkF_0cB2amOkOQhj2w%3A1757577979356&ouid=111764758535047118539&includes_info_params=true&cros_files=false&VER=8&lsq=1757581036613&u=12366784586647857701&vc=1&c=1&w=1&flr=0&gsi=0&ssfi=18425&smv=140&smb=%5B2147483647%2C%20ABw%3D%5D&cimpl=0&RID=rpc&SID=950E38425A3E17B7&CI=0&AID=17&TYPE=xmlhttp&zx=wz79o0ozmfnn&t=1, message=Не удается записать данные в транспортное соединение: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error (44b4:1a7c)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording.Error (44b4:1a7c)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58884
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58887
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/invite/oCXZfeOjeX5DcDZ2hTpBbyLoeIv18pr80QheJoVP4ErLwgZkfCnxWEQg3mQa6U4vvxA8lrrC_3luZRDOyAfovmwH1dk_hYo4iqaB8PxPhYU= ...
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/invite/oCXZfeOjeX5DcDZ2hTpBbyLoeIv18pr80QheJoVP4ErLwgZkfCnxWEQg3mQa6U4vvxA8lrrC_3luZRDOyAfovmwH1dk_hYo4iqaB8PxPhYU= ...
+[Proxy Recording  (44b4:2e44)] Received response of 1433 header and 0 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/invite/oCXZfeOjeX5DcDZ2hTpBbyLoeIv18pr80QheJoVP4ErLwgZkfCnxWEQg3mQa6U4vvxA8lrrC_3luZRDOyAfovmwH1dk_hYo4iqaB8PxPhYU=
+[Web Request      (44b4:2e44)] "GET https://dev-boomq.pflb.ru/auth-srv/invite/oCXZfeOjeX5DcDZ2hTpBbyLoeIv18pr80QheJoVP4ErLwgZkfCnxWEQg3mQa6U4vvxA8lrrC_3luZRDOyAfovmwH1dk_hYo4iqaB8PxPhYU="   
+[Network Analyzer (44b4:2e44)]   (Sid: 66) Client -> Server @ : 1515 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2e44)]   (Sid: 66) Server -> Client : 1448 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2e44)] Sent 0 bytes to client @ 192.168.0.103:58884
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58890
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/change-password ...
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://dev-boomq.pflb.ru:443/change-password ...
+[Proxy Recording  (44b4:3e28)] Received response of 273 header and 1489 body bytes from https://dev-boomq.pflb.ru:443/change-password
+[Web Request      (44b4:3e28)] "GET https://dev-boomq.pflb.ru/change-password"   
+[Network Analyzer (44b4:3e28)]   (Sid: 67) Client -> Server @ : 1835 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 67) Server -> Client : 290 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 67) Server -> Client : 1489 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 1489 bytes to client @ 192.168.0.103:58890
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58895
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58898
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58901
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  (44b4:1a7c)] Received response of 475 header and 166 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/user
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/auth-srv/user"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 68) Client -> Server @ : 2430 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 68) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 68) Server -> Client : 166 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 166 bytes to client @ 192.168.0.103:58895
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58906
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Proxy Recording  (44b4:1a7c)] Received response of 475 header and 2 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/identityProvider
+[Proxy Recording  (44b4:2a7c)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3124388678620693797?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  (44b4:2a7c)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3124388678620693797?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/auth-srv/identityProvider"   
+[Proxy Recording  (44b4:39ec)] Received response of 557 header and 10581 body bytes from https://login.live.com:443/RST2.srf
+[Network Analyzer (44b4:1a7c)]   (Sid: 69) Client -> Server @ : 2442 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 69) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 69) Server -> Client : 2 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 2 bytes to client @ 192.168.0.103:58906
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58909
+[Proxy Recording  (44b4:39ec)] Sent 10581 bytes to client @ 192.168.0.103:58887
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58912
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4:2e44)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  (44b4:2a7c)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3124388678620693797?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Web Request      (44b4:2a7c)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-3124388678620693797?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Proxy Recording  (44b4:2e44)] Received response of 557 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Network Analyzer (44b4:2a7c)]   (Sid: 70) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58915
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58916
+[Network Analyzer (44b4:2a7c)]   (Sid: 70) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2a7c)]   (Sid: 70) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2a7c)] Sent 20 bytes to client @ 192.168.0.103:58898
+[Web Request      (44b4:2e44)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer (44b4:2e44)]   (Sid: 71) Client -> Server @ : 2019 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2e44)]   (Sid: 71) Server -> Client : 546 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2e44)]   (Sid: 71) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2e44)] Sent 1714 bytes to client @ 192.168.0.103:58901
+[Proxy Recording  (44b4:1a7c)] Received response of 475 header and 267 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team/22
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/auth-srv/team/22"   
+[Network Analyzer (44b4:1a7c)]   (Sid: 72) Client -> Server @ : 2433 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 72) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 72) Server -> Client : 267 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 267 bytes to client @ 192.168.0.103:58909
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58917
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58918
+[Proxy Recording  (44b4:2a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:2a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  (44b4:2a7c)] Received response of 2957 header and 316 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22
+[Web Request      (44b4:2a7c)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember/teamContext?teamId=22"   
+[Network Analyzer (44b4:2a7c)]   (Sid: 73) Client -> Server @ : 3692 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:2a7c)]   (Sid: 73) Server -> Client : 2944 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:2a7c)]   (Sid: 73) Server -> Client : 316 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:2a7c)] Sent 316 bytes to client @ 192.168.0.103:58917
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58927
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  (44b4:49ec)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording  (44b4:49ec)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording  (44b4:1a7c)] Received response of 363 header and 531 body bytes from https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc
+[Web Request      (44b4:1a7c)] "GET https://dev-boomq.pflb.ru/test-runner-srv/testRunner?sort=id,desc"   
+[Proxy Recording  (44b4:5304)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording.Error (44b4:49ec)] Failed to connect to server https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens.
+Message=ProtocolError, status=Удаленный сервер возвратил ошибку: (403) Запрещено.
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  (44b4:49ec)] Checking if server request client certificate...
+
+[Network Analyzer (44b4:1a7c)]   (Sid: 74) Client -> Server @ : 2974 bytes (SSL)(Service=HTTP)
+[Proxy Recording.Error (44b4:49ec)] Checking for client cert request**********
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58934
+[Network Analyzer (44b4:1a7c)]   (Sid: 74) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:1a7c)]   (Sid: 74) Server -> Client : 531 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:1a7c)] Sent 531 bytes to client @ 192.168.0.103:58927
+[Proxy Recording.Error (44b4:2e44)] Exception is caught while trying to connect to https://sync.browser.yandex.net:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  (44b4:45d8)] Client request from @ 192.168.0.103:58937
+[Proxy Recording.Error (44b4:2e44)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  (44b4:3e28)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  (44b4:3e28)] Received response of 251 header and 834 body bytes from https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Network Analyzer (44b4:3e28)]   (Sid: 75) Client -> Server @ : 647 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:3e28)] "POST https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3"   
+[Network Analyzer (44b4:3e28)]   (Sid: 75) Client -> Server @ : 2056 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 75) Server -> Client : 268 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:3e28)]   (Sid: 75) Server -> Client : 834 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:3e28)] Sent 834 bytes to client @ 192.168.0.103:58915
+[Proxy Recording  (44b4:5304)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  (44b4:39ec)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  (44b4:1a7c)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Proxy Recording  (44b4:5304)] Received response of 252 header and 1085 body bytes from https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3
+[Network Analyzer (44b4:5304)]   (Sid: 76) Client -> Server @ : 647 bytes (SSL)(Service=HTTP)
+[Web Request      (44b4:5304)] "POST https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3"   
+[Network Analyzer (44b4:5304)]   (Sid: 76) Client -> Server @ : 1996 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:5304)]   (Sid: 76) Server -> Client : 269 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:5304)]   (Sid: 76) Server -> Client : 1085 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:5304)] Sent 1085 bytes to client @ 192.168.0.103:58916
+[Proxy Recording  (44b4:1a7c)] Received response of 377 header and 222 body bytes from https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6
+[Proxy Recording  (44b4:39ec)] Received response of 438 header and 66848 body bytes from https://dev-boomq.pflb.ru:443/project-srv/modelSchema
+[Proxy Recording  (44b4:1a7c)] Sent 222 bytes to client @ 192.168.0.103:58937
+[Web Request      (44b4:39ec)] "GET https://dev-boomq.pflb.ru/project-srv/modelSchema"   
+[Network Analyzer (44b4:39ec)]   (Sid: 77) Client -> Server @ : 2441 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 77) Server -> Client : 425 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:39ec)]   (Sid: 77) Server -> Client : 66848 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:39ec)] Sent 66848 bytes to client @ 192.168.0.103:58912
+[Proxy Recording  (44b4:49ec)] Received response of 235 header and 1484 body bytes from https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens
+[Web Request      (44b4:49ec)] "GET https://paymentinstruments.mp.microsoft.com/v7.0/users/me/networktokens/tokens"   
+[Network Analyzer (44b4:49ec)]   (Sid: 78) Client -> Server @ : 2067 bytes (SSL)(Service=HTTP)
+[Network Analyzer (44b4:49ec)]   (Sid: 78) Server -> Client : 259 bytes (SSL) (Service=HTTP)
+[Network Analyzer (44b4:49ec)]   (Sid: 78) Server -> Client : 1484 bytes (SSL) (Service=HTTP)
+[Proxy Recording  (44b4:49ec)] Sent 1484 bytes to client @ 192.168.0.103:58918
+[User action                 ] EndTransactionEvent UC_01_TR_05_create_pass 

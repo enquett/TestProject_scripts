@@ -1,0 +1,164 @@
+boomqTestPlan:
+  configurationElements:
+  - type: "HTTP_COOKIE_MANAGER"
+    id: "bffbd00a-eded-7403-456b-36ce8712588c"
+    label: "Http cookie manager"
+    enabled: true
+    clearEachIteration: false
+    clearControlledByThreadGroup: false
+    cookiePolicy: "STANDARD"
+    userDefinedCookies: []
+  - type: "HTTP_HEADER_MANAGER"
+    id: "b8f3ea1a-0779-e2fa-5c2b-fb2e2b325962"
+    label: "Http header manager"
+    enabled: true
+    headers:
+      User-Agent: "Mozilla/5.0"
+  - type: "HTTP_REQUEST_DEFAULTS"
+    id: "2288f770-6879-64a7-5dca-0c06f6b1dd0d"
+    label: "Http request defaults"
+    enabled: true
+    protocol: null
+    serverName: null
+    port: null
+    path: null
+    responseTimeout: 120000
+    connectTimeout: 60000
+    clientImplementation: null
+    contentEncoding: null
+    queryParameters: null
+    bodyParameters: null
+    body: null
+    proxyProperties: null
+    retrieveAllEmbeddedResources: null
+    useParallelDownloads: null
+    parallelDownloadsPoolSize: null
+    urlMustMatch: null
+    urlMustNotMatch: null
+    sourceAddress: null
+    saveResponseAsMd5Hash: null
+  urlOverwrites: null
+  threadGroups:
+  - type: "BOOMQ_STABLE_SCALABILITY"
+    id: "ec21f314-1b08-cd03-66d4-a81f8f55d699"
+    label: "Thread_group_hyisdqm"
+    typeDisplayName: ""
+    enabled: true
+    threadGroupElements:
+    - type: "CONTROLLER"
+      id: "a6072fa6-a446-fb1f-4a99-41eb6a152f5b"
+      label: "Transaction_kwygnopvp"
+      typeDisplayName: "Transaction Controller"
+      timerList: []
+      enabled: true
+      creationIndex: 1
+      individualProperties:
+        type: "TRANSACTION"
+        generateParentSampler: false
+        includeDurationOfAllElementsToGeneratedSampler: false
+      children:
+      - type: "SAMPLER"
+        id: "75d96f80-fe14-5429-d843-ac6a9dcaebae"
+        label: "https://www.advantageonlineshopping.com/"
+        typeDisplayName: "HTTP Request"
+        timerList: []
+        enabled: true
+        individualProperties:
+          type: "HTTP"
+          method: "GET"
+          protocol: "https"
+          serverName: "www.advantageonlineshopping.com"
+          port: ""
+          path: "/"
+          connectTimeout: null
+          responseTimeout: null
+          clientImplementation: null
+          contentEncoding: null
+          queryParameters: []
+          bodyParameters: []
+          headers: {}
+          body: ""
+          automaticallyRedirect: false
+          followRedirects: true
+          useKeepAlive: true
+          browserCompatibleHeaders: false
+          doMultipartPost: false
+          filesUpload: null
+          responsePreview: null
+          proxyProperties: null
+          retrieveAllEmbeddedResources: true
+          useParallelDownloads: null
+          parallelDownloadsPoolSize: null
+          urlMustMatch: null
+          urlMustNotMatch: null
+          sourceAddress: null
+          saveResponseAsMd5Hash: null
+        assertions: []
+        extractors: []
+    boomqConfiguration:
+      resourceConfiguration:
+        testRunnerIds:
+        - 2
+        cloudTestRunLocationRequirements: null
+        entTestRunLocationRequirements: null
+        memoryMb: null
+        cpuShares: null
+      pacingConfiguration: null
+      loadProfilePercent: 100
+    loadProfile: null
+  timers:
+  - timerType: "CONSTANT"
+    id: "47cf1931-12ed-83b9-c91e-92944fcaeaea"
+    typeDisplayName: null
+    label: "boomq_timer_47cf1931-12ed-83b9-c91e-92944fcaeaea"
+    enabled: true
+    durationMs: 8000
+  loadProfileType: "PER_TEST"
+  loadProfile:
+    boomqProfileType: "STABLE"
+    stepCount: 1
+    usersPerStep: 1
+    stepLengthMs: 60000
+    rampUpMs: 0
+    rampDownMs: 0
+    durationAddedOnLastStepMs: 0
+  runThreadGroupConsecutively: false
+  runTearDownAfterShutdown: true
+  functionalMode: false
+  classpath: null
+slaGroupList:
+- type: "GENERAL_TEST_SLA"
+  targetType: "TEST"
+  slaList:
+  - restrictionType: "AVERAGE"
+    fromDate: 21
+    toDate: 39
+    operation: "LESS_EQUALS"
+    value: 1.0
+    result: null
+    status: "NOT_COUNTED"
+  - restrictionType: "ERROR_RATE"
+    fromDate: 2
+    toDate: 9
+    operation: "LESS_EQUALS"
+    value: 12.0
+    result: null
+    status: "NOT_COUNTED"
+- type: "TRANSACTION_SLA"
+  targetType: "TRANSACTION"
+  slaList:
+  - restrictionType: "AVERAGE"
+    fromDate: 11
+    toDate: 28
+    operation: "LESS_EQUALS"
+    value: 1.0
+    result: null
+    status: "NOT_COUNTED"
+  transactionName: "Transaction_kwygnopvp"
+  transactionId: "a6072fa6-a446-fb1f-4a99-41eb6a152f5b"
+  threadGroupName: "Thread_group_hyisdqm"
+  threadGroupId: "ec21f314-1b08-cd03-66d4-a81f8f55d699"
+resourceConfiguration: null
+supportingFiles: []
+supportingFilesV2: []
+importedJmxFileLocation: null

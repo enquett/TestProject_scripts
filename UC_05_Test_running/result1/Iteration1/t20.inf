@@ -1,0 +1,18 @@
+[t20]
+FileName2=t1_1_main.css
+RawStepEndTime=1760121413654
+RequestBodyFile=t20_RequestBody.txt
+RawStepName=test_id
+ContentType=application/json
+URL1=https://dev-boomq.pflb.ru/project-srv/project/2533
+URL2=https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css
+URL3=https://dev-boomq.pflb.ru/static/js/main.cddf1824.js
+ResponseHeaderFile=t20_ResponseHeader.txt
+SnapshotXmlFile=snapshot_15.xml
+RequestHeaderFile=t20_RequestHeader.txt
+SaveSnapshotResources=1
+RawStepStartTime=1760121413596
+Total=3
+StepName=Url: test_id
+FileName1=t20.json
+FileName3=t1_0_main.UNK

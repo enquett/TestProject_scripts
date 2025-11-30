@@ -1,0 +1,10 @@
+GET https://arc.msn.com/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81 HTTP/1.1
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0
+Accept-Encoding: gzip, deflate, zstd
+Accept-Language: ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7
+Host: arc.msn.com
+Connection: Keep-Alive
+

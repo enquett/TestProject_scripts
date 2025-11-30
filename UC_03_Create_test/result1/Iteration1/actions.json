@@ -1,0 +1,108 @@
+[
+    {
+        "actionName": "Action",
+        "steps": [
+            {
+                "stepId": "STEP1",
+                "stepName": "Url: dev-boomq.pflb.ru",
+                "infFile": "t1.inf",
+                "time": 1760123942642
+            },
+            {
+                "stepId": "STEP2",
+                "stepName": "Url: dev-boomq.pflb.ru_2",
+                "infFile": "t2.inf",
+                "time": 1760123942727
+            },
+            {
+                "stepId": "STEP3",
+                "stepName": "Submit Data: login",
+                "infFile": "t4.inf",
+                "time": 1760123943064
+            },
+            {
+                "stepId": "STEP4",
+                "stepName": "Url: config.json",
+                "infFile": "t5.inf",
+                "time": 1760123943169
+            },
+            {
+                "stepId": "STEP5",
+                "stepName": "Url: modelSchema",
+                "infFile": "t6.inf",
+                "time": 1760123943305
+            },
+            {
+                "stepId": "STEP6",
+                "stepName": "Url: user",
+                "infFile": "t7.inf",
+                "time": 1760123943381
+            },
+            {
+                "stepId": "STEP7",
+                "stepName": "Url: identityProvider",
+                "infFile": "t8.inf",
+                "time": 1760123943456
+            },
+            {
+                "stepId": "STEP8",
+                "stepName": "Url: team",
+                "infFile": "t9.inf",
+                "time": 1760123943558
+            },
+            {
+                "stepId": "STEP9",
+                "stepName": "Url: user",
+                "infFile": "t11.inf",
+                "time": 1760123943656
+            },
+            {
+                "stepId": "STEP10",
+                "stepName": "Url: teamContext",
+                "infFile": "t13.inf",
+                "time": 1760123943758
+            },
+            {
+                "stepId": "STEP11",
+                "stepName": "Url: label",
+                "infFile": "t14.inf",
+                "time": 1760123943890
+            },
+            {
+                "stepId": "STEP12",
+                "stepName": "Url: project",
+                "infFile": "t15.inf",
+                "time": 1760123943999
+            },
+            {
+                "stepId": "STEP13",
+                "stepName": "Custom Request: project_2",
+                "infFile": "t16.inf",
+                "time": 1760123944330
+            }
+        ],
+        "transactions": [
+            {
+                "transactionName": "UC_03_TR_01_login",
+                "rawStartTime": 1760123942753,
+                "rawEndTime": 1760123943790,
+                "thinkTime": 0.0,
+                "wastedTime": 0.10753178596496582
+            },
+            {
+                "transactionName": "UC_03_TR_02_Create_test",
+                "rawStartTime": 1760123943805,
+                "rawEndTime": 1760123944345,
+                "thinkTime": 0.0,
+                "wastedTime": 0.041606903076171878
+            },
+            {
+                "transactionName": "UC_03_ALL",
+                "rawStartTime": 1760123942737,
+                "rawEndTime": 1760123944361,
+                "thinkTime": 0.0,
+                "wastedTime": 0.1491386890411377
+            }
+        ]
+    }
+]

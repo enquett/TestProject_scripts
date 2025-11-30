@@ -1,0 +1,16 @@
+GET https://dev-boomq.pflb.ru/auth-srv/team?size=2 HTTP/1.1
+sec-ch-ua-platform: "Windows"
+Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc19ub3RpZmljYXRlZCI6ZmFsc2UsInVzZXJfaWQiOjE5MjIsInVzZXJfbmFtZSI6Im5hZ3J1emthNV9ncjAzQG1haWwuY29tIiwic2NvcGUiOlsidHJ1c3QiLCJyZWFkIiwid3JpdGUiXSwidXNlcl9sYW5ndWFnZSI6IlJVIiwiZXhwIjoxNzU3NjM5NDQ3LCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwianRpIjoiMTVhMWY0MjEtM2ZkMy00OTkzLWFiNzMtZjliNzgyNWZkZWVmIiwiY2xpZW50X2lkIjoiY2xpZW50In0.cqZYhxLX6x4k9J6AQjRVxHKFpesDy5A463FmVAKrn2FzSN1y9uzQAEIe64Wm0GiSZ-Isy8ZeTYyr-GnMuyjq20K8yqFJV-E8p44_wm_Ytzyi-Qdz4zSnn4FWOKgH5Z-NuOErmGwIdN0X9eebGo2BMmrC19lR_LcR_9qhcQ3RFiH-PRrhE2ale-r3STddL-dNP0N1xG_uNI5raInePTScyVwu1amtaMHjJHrOCH6Og_y3x3pxsMK47kjalKuazP7DBuzE9OAVULFdqQ6JeiaRNZAJenR4E65OTaaIQvLZEp-edIKELbBdrwIXNLV1yBBOBkhkZToggzdWW0QLyn4kwg
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0
+Accept: */*
+sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Microsoft Edge";v="140"
+sec-ch-ua-mobile: ?0
+Sec-Fetch-Site: same-origin
+Sec-Fetch-Mode: cors
+Sec-Fetch-Dest: empty
+Referer: https://dev-boomq.pflb.ru/account/new-test
+Accept-Encoding: gzip, deflate, zstd
+Accept-Language: ru
+Cookie: boomq_auth=eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc19ub3RpZmljYXRlZCI6ZmFsc2UsInVzZXJfaWQiOjE5MjIsInVzZXJfbmFtZSI6Im5hZ3J1emthNV9ncjAzQG1haWwuY29tIiwic2NvcGUiOlsidHJ1c3QiLCJyZWFkIiwid3JpdGUiXSwidXNlcl9sYW5ndWFnZSI6IlJVIiwiZXhwIjoxNzU3NjM5NDQ3LCJhdXRob3JpdGllcyI6WyJST0xFX1VTRVIiXSwianRpIjoiMTVhMWY0MjEtM2ZkMy00OTkzLWFiNzMtZjliNzgyNWZkZWVmIiwiY2xpZW50X2lkIjoiY2xpZW50In0.cqZYhxLX6x4k9J6AQjRVxHKFpesDy5A463FmVAKrn2FzSN1y9uzQAEIe64Wm0GiSZ-Isy8ZeTYyr-GnMuyjq20K8yqFJV-E8p44_wm_Ytzyi-Qdz4zSnn4FWOKgH5Z-NuOErmGwIdN0X9eebGo2BMmrC19lR_LcR_9qhcQ3RFiH-PRrhE2ale-r3STddL-dNP0N1xG_uNI5raInePTScyVwu1amtaMHjJHrOCH6Og_y3x3pxsMK47kjalKuazP7DBuzE9OAVULFdqQ6JeiaRNZAJenR4E65OTaaIQvLZEp-edIKELbBdrwIXNLV1yBBOBkhkZToggzdWW0QLyn4kwg
+Host: dev-boomq.pflb.ru
+

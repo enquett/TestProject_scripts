@@ -1,0 +1,1594 @@
+[API Trapper      ( 4f0:234c)] Recording in 32-bit mode: C:\Program Files (x86)\Micro Focus\LoadRunner\Bin\HP.LR.ProxyRecorderStarter.exe
+[Network Analyzer ( e98:1f6c)] ------------------------------------------------------------------------------------------
+[Network Analyzer ( e98:1f6c)] Load Network Traffic Analyzers:
+[Network Analyzer ( e98:1f6c)]     Analyzer Module: WPLUS (value=)
+[Network Analyzer ( e98:1f6c)]     Analyzer Module: WebBase (value=GetHttpProtocolAnalyzer:api_http_filter.dll)
+[Network Analyzer ( e98:1f6c)]     + Network Analyzer: api_http_filter.dll @ GetHttpProtocolAnalyzer Loaded!
+[Network Analyzer ( e98:1f6c)]     + Interception Auditors: WinInetWplusInterceptionAudit:api_http_filter.dll
+[Network Analyzer ( e98:1f6c)]     Analyzer Module: QTWeb (value=GetWebSocketProtocolAnalyzer:WebSocketAnalyzer.dll)
+[Network Analyzer ( e98:1f6c)]     + Network Analyzer: WebSocketAnalyzer.dll @ GetWebSocketProtocolAnalyzer Loaded!
+[Network Analyzer ( e98:1f6c)]     Analyzer Module: local_server (value=)
+[Network Analyzer ( e98:1f6c)] ------------------------------------------------------------------------------------------
+[Proxy Recording  ( e98:1f6c)] Started proxy on port 8889 listening IP 192.168.0.103, 127.0.0.1, in synchronous mode
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52187
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52188
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52189
+[Proxy Recording  ( e98:3f60)] Trying to connect to http://edge.microsoft.com/browsernetworktime/time/1/current?cup2key=2:lBq2g8yYUlxeFaCCWLzu2XuTMK8i92vHJLWtbSC9LpE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52190
+[Proxy Recording  ( e98:3f60)] Trying to connect to http://edge.microsoft.com/browsernetworktime/time/1/current?cup2key=2:lBq2g8yYUlxeFaCCWLzu2XuTMK8i92vHJLWtbSC9LpE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52191
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52192
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52193
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52194
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52195
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52196
+[Proxy Recording.Error ( e98:3e78)] Exception is caught while trying to connect to https://dev-boomq.pflb.ru:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:3e78)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:3f60)] Received response of 740 header and 100 body bytes from http://edge.microsoft.com/browsernetworktime/time/1/current?cup2key=2:lBq2g8yYUlxeFaCCWLzu2XuTMK8i92vHJLWtbSC9LpE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855
+[Web Request      ( e98:3f60)] "GET http://edge.microsoft.com/browsernetworktime/time/1/current?cup2key=2:lBq2g8yYUlxeFaCCWLzu2XuTMK8i92vHJLWtbSC9LpE&cup2hreq=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"   
+[Network Analyzer ( e98:3f60)]   (Sid:  1) Client -> Server @ : 678 bytes (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid:  1) Server -> Client : 757 bytes  (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid:  1) Server -> Client : 100 bytes  (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 100 bytes to client @ 192.168.0.103:52187
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52201
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52202
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52203
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52204
+[Proxy Recording.Error ( e98:4008)] Exception is caught while trying to connect to https://dev-boomq.pflb.ru:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:4008)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:1970)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:1970)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:4220)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:4220)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:2428)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:2428)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52207
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/authorize ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/authorize ...
+[Proxy Recording  ( e98:42a4)] Received response of 273 header and 1489 body bytes from https://dev-boomq.pflb.ru:443/authorize
+[Web Request      ( e98:42a4)] "GET https://dev-boomq.pflb.ru/authorize"   
+[Network Analyzer ( e98:42a4)]   (Sid:  2) Client -> Server @ : 700 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid:  2) Server -> Client : 290 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid:  2) Server -> Client : 1489 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 1489 bytes to client @ 192.168.0.103:52204
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52226
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52227
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://edge.microsoft.com:443/identity/api/v3/msa ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10 ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10 ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://edge.microsoft.com:443/identity/api/v3/msa ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  ( e98:3e78)] Received response of 477 header and 295 body bytes from https://edge.microsoft.com:443/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10
+[Proxy Recording  ( e98:2f40)] Received response of 316 header and 3199 body bytes from https://edge.microsoft.com:443/identity/api/v3/msa
+[Web Request      ( e98:3e78)] "GET https://edge.microsoft.com/serviceexperimentation/v3/?osname=win&channel=stable&osver=10.0.26100&devicefamily=desktop&installdate=1737291524&clientversion=140.0.3485.54&experimentationmode=2&scpguard=1&scpfull=0&scpver=10"   
+[Network Analyzer ( e98:3e78)]   (Sid:  3) Client -> Server @ : 1017 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid:  3) Server -> Client : 494 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid:  3) Server -> Client : 295 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 295 bytes to client @ 192.168.0.103:52202
+[Network Analyzer ( e98:2f40)]   (Sid:  4) Client -> Server @ : 805 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:2f40)] "POST https://edge.microsoft.com/identity/api/v3/msa"   
+[Network Analyzer ( e98:2f40)]   (Sid:  4) Client -> Server @ : 1546 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid:  4) Server -> Client : 333 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid:  4) Server -> Client : 3199 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2f40)] Sent 3199 bytes to client @ 192.168.0.103:52201
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:3f60)] Received response of 1032 header and 109 body bytes from https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo
+[Network Analyzer ( e98:3f60)]   (Sid:  5) Client -> Server @ : 642 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:3f60)] "POST https://www.bing.com/api/shopping/v1/savings/rewards/rewardsUserInfo"   
+[Network Analyzer ( e98:3f60)]   (Sid:  5) Client -> Server @ : 82 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid:  5) Server -> Client : 1049 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid:  5) Server -> Client : 109 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 109 bytes to client @ 192.168.0.103:52203
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52256
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3 ...
+[Proxy Recording  ( e98:4008)] Received response of 261 header and 189344 body bytes from https://dev-boomq.pflb.ru:443/static/css/main.64a4c65b.css
+[Web Request      ( e98:4008)] "GET https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css"   
+[Network Analyzer ( e98:4008)]   (Sid:  6) Client -> Server @ : 577 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid:  6) Server -> Client : 278 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid:  6) Server -> Client : 189344 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 189344 bytes to client @ 192.168.0.103:52226
+[Proxy Recording  ( e98:34f4)] Received response of 251 header and 820 body bytes from https://nav-edge.smartscreen.microsoft.com:443/api/browser/edge/navigate/3
+[Network Analyzer ( e98:34f4)]   (Sid:  7) Client -> Server @ : 647 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:34f4)] "POST https://nav-edge.smartscreen.microsoft.com/api/browser/edge/navigate/3"   
+[Network Analyzer ( e98:34f4)]   (Sid:  7) Client -> Server @ : 1206 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid:  7) Server -> Client : 268 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid:  7) Server -> Client : 820 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:34f4)] Sent 820 bytes to client @ 192.168.0.103:52207
+[Proxy Recording  ( e98:30e0)] Received response of 557 header and 16957 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:30e0)] Sent 16957 bytes to client @ 192.168.0.103:52196
+[Proxy Recording  ( e98:42c4)] Received response of 557 header and 10581 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:42c4)] Sent 10581 bytes to client @ 192.168.0.103:52195
+[Proxy Recording  ( e98:4220)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:4220)] Received response of 557 header and 18685 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:4220)] Sent 18685 bytes to client @ 192.168.0.103:52256
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52263
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://www.bing.com:443/fd/auth/signin/v2?action=header ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://www.bing.com:443/fd/auth/signin/v2?action=header ...
+[Proxy Recording  ( e98:3e78)] Received response of 3081 header and 0 body bytes from https://www.bing.com:443/fd/auth/signin/v2?action=header
+[Web Request      ( e98:3e78)] "GET https://www.bing.com/fd/auth/signin/v2?action=header"   
+[Network Analyzer ( e98:3e78)]   (Sid:  8) Client -> Server @ : 4271 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid:  8) Server -> Client : 3098 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 0 bytes to client @ 192.168.0.103:52263
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52266
+[Proxy Recording  ( e98:2428)] Received response of 292 header and 3435354 body bytes from https://dev-boomq.pflb.ru:443/static/js/main.cddf1824.js
+[Web Request      ( e98:2428)] "GET https://dev-boomq.pflb.ru/static/js/main.cddf1824.js"   
+[Network Analyzer ( e98:2428)]   (Sid:  9) Client -> Server @ : 561 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid:  9) Server -> Client : 309 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid:  9) Server -> Client : 3435354 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2428)] Sent 3435354 bytes to client @ 192.168.0.103:52227
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52273
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52274
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52279
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52280
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52281
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52282
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52283
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52284
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52294
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52295
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff ...
+[Proxy Recording  ( e98:30e0)] Received response of 263 header and 8365 body bytes from https://dev-boomq.pflb.ru:443/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg
+[Proxy Recording  ( e98:1970)] Received response of 262 header and 1861 body bytes from https://dev-boomq.pflb.ru:443/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff ...
+[Web Request      ( e98:30e0)] "GET https://dev-boomq.pflb.ru/static/media/logo.f5ae2890e77693e018920d4ad41c643c.svg"   
+[Network Analyzer ( e98:30e0)]   (Sid: 10) Client -> Server @ : 649 bytes (SSL)(Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff ...
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff ...
+[Network Analyzer ( e98:30e0)]   (Sid: 10) Server -> Client : 280 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 10) Server -> Client : 8365 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:30e0)] Sent 8365 bytes to client @ 192.168.0.103:52273
+[Web Request      ( e98:1970)] "GET https://dev-boomq.pflb.ru/static/media/loading.b59fa25397e07d75b9ac55ace151e625.svg"   
+[Network Analyzer ( e98:1970)]   (Sid: 11) Client -> Server @ : 652 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 11) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 11) Server -> Client : 1861 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 1861 bytes to client @ 192.168.0.103:52274
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52297
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52298
+[Proxy Recording  ( e98:42a4)] Received response of 262 header and 138600 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff
+[Web Request      ( e98:42a4)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Regular.3db65dc4b858f0fed4fb.woff"   
+[Network Analyzer ( e98:42a4)]   (Sid: 12) Client -> Server @ : 641 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 12) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 12) Server -> Client : 138600 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 138600 bytes to client @ 192.168.0.103:52282
+[Proxy Recording  ( e98:2f40)] Received response of 262 header and 138516 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff
+[Web Request      ( e98:2f40)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Medium.d42dad28f6470e5162c2.woff"   
+[Network Analyzer ( e98:2f40)]   (Sid: 13) Client -> Server @ : 640 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 13) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:34f4)] Received response of 557 header and 19005 body bytes from https://login.live.com:443/RST2.srf
+[Network Analyzer ( e98:2f40)]   (Sid: 13) Server -> Client : 138516 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2f40)] Sent 138516 bytes to client @ 192.168.0.103:52281
+[Proxy Recording  ( e98:34f4)] Sent 19005 bytes to client @ 192.168.0.103:52266
+[Proxy Recording  ( e98:3f60)] Received response of 262 header and 138232 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52299
+[Web Request      ( e98:3f60)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-SemiBold.197213592de7a2a62e06.woff"   
+[Network Analyzer ( e98:3f60)]   (Sid: 14) Client -> Server @ : 642 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 14) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 14) Server -> Client : 138232 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 138232 bytes to client @ 192.168.0.103:52279
+[Proxy Recording  ( e98:4220)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4220)] Received response of 258 header and 310 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      ( e98:4220)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/8066415539964960608?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer ( e98:4220)]   (Sid: 15) Client -> Server @ : 492 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 15) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 15) Server -> Client : 310 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4220)] Sent 310 bytes to client @ 192.168.0.103:52283
+[Proxy Recording  ( e98:17fc)] Received response of 262 header and 138900 body bytes from https://dev-boomq.pflb.ru:443/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff
+[Web Request      ( e98:17fc)] "GET https://dev-boomq.pflb.ru/static/media/Montserrat-Bold.180ba33d8de7dcfe80a0.woff"   
+[Network Analyzer ( e98:17fc)]   (Sid: 16) Client -> Server @ : 638 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 16) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 16) Server -> Client : 138900 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Sent 138900 bytes to client @ 192.168.0.103:52280
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52300
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52305
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52306
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52307
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52308
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52309
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52310
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52311
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52312
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52313
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52316
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://arc.msn.com:443/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81 ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://arc.msn.com:443/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81 ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52325
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52326
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/favicon.png ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/favicon.png ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52341
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52342
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52343
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52344
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52345
+[Proxy Recording  ( e98:3f60)] Received response of 258 header and 1016 body bytes from https://dev-boomq.pflb.ru:443/favicon.png
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52346
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52347
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52348
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52349
+[Web Request      ( e98:3f60)] "GET https://dev-boomq.pflb.ru/favicon.png"   
+[Network Analyzer ( e98:3f60)]   (Sid: 17) Client -> Server @ : 606 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 17) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 17) Server -> Client : 1016 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 1016 bytes to client @ 192.168.0.103:52300
+[Proxy Recording  ( e98:3e78)] Received response of 591 header and 2138 body bytes from https://arc.msn.com:443/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81
+[Web Request      ( e98:3e78)] "GET https://arc.msn.com/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81"   
+[Network Analyzer ( e98:3e78)]   (Sid: 18) Client -> Server @ : 659 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 18) Server -> Client : 608 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 18) Server -> Client : 2138 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 2138 bytes to client @ 192.168.0.103:52284
+[Proxy Recording  ( e98:1970)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:1970)] Received response of 1007 header and 418 body bytes from https://www.bing.com:443/api/shopping/v1/user/shoppingsettings
+[Web Request      ( e98:1970)] "GET https://www.bing.com/api/shopping/v1/user/shoppingsettings"   
+[Network Analyzer ( e98:1970)]   (Sid: 19) Client -> Server @ : 399 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 19) Server -> Client : 1024 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Network Analyzer ( e98:1970)]   (Sid: 19) Server -> Client : 418 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 418 bytes to client @ 192.168.0.103:52306
+[Proxy Recording  ( e98:2428)] Trying to connect to https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites ...
+[Proxy Recording  ( e98:30e0)] Received response of 557 header and 17873 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:30e0)] Sent 17873 bytes to client @ 192.168.0.103:52298
+[Proxy Recording  ( e98:4008)] Received response of 557 header and 17809 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:4008)] Sent 17809 bytes to client @ 192.168.0.103:52297
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:3e78)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:2d08)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:3e78)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:2d08)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:42a4)] Exception is caught while trying to connect to https://clients2.google.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:42a4)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:2428)] Received response of 389 header and 337 body bytes from https://xpaywalletcdn-prod.azureedge.net:443/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites
+[Web Request      ( e98:2428)] "GET https://xpaywalletcdn-prod.azureedge.net/mswallet/CardRoaming/V1/GetRoamingSaveDisabledSites"   
+[Network Analyzer ( e98:2428)]   (Sid: 20) Client -> Server @ : 534 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 20) Server -> Client : 378 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 20) Server -> Client : 337 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2428)] Sent 337 bytes to client @ 192.168.0.103:52295
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52360
+[Proxy Recording  ( e98:4220)] Trying to connect to https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo ...
+[Proxy Recording  ( e98:2f40)] Received response of 691 header and 671939 body bytes from https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52361
+[Web Request      ( e98:2f40)] "GET https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json"   
+[Network Analyzer ( e98:2f40)]   (Sid: 21) Client -> Server @ : 411 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 21) Server -> Client : 708 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 21) Server -> Client : 671939 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2f40)] Sent 671939 bytes to client @ 192.168.0.103:52299
+[Proxy Recording  ( e98:4220)] Received response of 1032 header and 109 body bytes from https://www.bing.com:443/api/shopping/v1/savings/rewards/rewardsUserInfo
+[Network Analyzer ( e98:4220)]   (Sid: 22) Client -> Server @ : 618 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:4220)] "POST https://www.bing.com/api/shopping/v1/savings/rewards/rewardsUserInfo"   
+[Network Analyzer ( e98:4220)]   (Sid: 22) Client -> Server @ : 82 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 22) Server -> Client : 1049 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 22) Server -> Client : 109 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4220)] Sent 109 bytes to client @ 192.168.0.103:52305
+[Proxy Recording.Error ( e98:30e0)] Exception is caught while trying to connect to https://www.bing.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:30e0)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:1970)] Exception is caught while trying to connect to https://sync.browser.yandex.net:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52362
+[Proxy Recording.Error ( e98:1970)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:4008)] Exception is caught while trying to connect to https://aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while trying to connect to https://edge.microsoft.com:443, message=Не удается прочитать данные из транспортного соединения: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording.Error ( e98:4008)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:42c4)] Received response of 494 header and 670 body bytes from https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json
+[Web Request      ( e98:42c4)] "GET https://xpaycdn-prod.azureedge.net/json/card-roaming/zipcode.json"   
+[Network Analyzer ( e98:42c4)]   (Sid: 23) Client -> Server @ : 495 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 23) Server -> Client : 483 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 23) Server -> Client : 670 bytes (SSL) (Service=HTTP)
+[Proxy Recording.Error ( e98:42c4)] Exception is caught while sending data to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json, message=Не удается записать данные в транспортное соединение: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=arbitration_priority_list&version=31.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=arbitration_priority_list&version=31.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&version=3.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&version=3.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://edge.microsoft.com:443/extensionwebstorebase/v1/crx ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json ...
+[Proxy Recording  ( e98:30e0)] Received response of 426 header and 0 body bytes from https://edge.microsoft.com:443/abusiveadblocking/api/v1/blocklist
+[Web Request      ( e98:30e0)] "GET https://edge.microsoft.com/abusiveadblocking/api/v1/blocklist"   
+[Network Analyzer ( e98:30e0)]   (Sid: 24) Client -> Server @ : 678 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 24) Server -> Client : 453 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:30e0)] Sent 0 bytes to client @ 192.168.0.103:52349
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Proxy Recording  ( e98:34f4)] Received response of 293 header and 267 body bytes from https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&version=3.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362
+[Web Request      ( e98:34f4)] "GET https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=domains_config_gz&version=3.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362"   
+[Network Analyzer ( e98:34f4)]   (Sid: 25) Client -> Server @ : 770 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid: 25) Server -> Client : 310 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid: 25) Server -> Client : 267 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:34f4)] Sent 267 bytes to client @ 192.168.0.103:52344
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc ...
+[Proxy Recording  ( e98:2428)] Received response of 794 header and 418 body bytes from https://www.bing.com:443/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s
+[Web Request      ( e98:2428)] "GET https://www.bing.com/api/shopping/v1/user/shoppingsettings?EnabledServiceFeaturesv2=edgeServerUX.shopping.msEdgeShoppingCashbackDismissTimeout2s"   
+[Network Analyzer ( e98:2428)]   (Sid: 26) Client -> Server @ : 703 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 26) Server -> Client : 811 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 26) Server -> Client : 418 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2428)] Sent 418 bytes to client @ 192.168.0.103:52346
+[Proxy Recording  ( e98:42a4)] Received response of 558 header and 825 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Network Analyzer ( e98:42a4)]   (Sid: 27) Client -> Server @ : 2946 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:42a4)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer ( e98:42a4)]   (Sid: 27) Client -> Server @ : 360 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 27) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 27) Server -> Client : 825 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 825 bytes to client @ 192.168.0.103:52345
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52393
+[Proxy Recording  ( e98:2f40)] Received response of 691 header and 671939 body bytes from https://www.bing.com:443/bloomfilterfiles/ExpandedDomainsFilterGlobal.json
+[User action                 ] StartTransactionEvent UC_02_TR_01_login [Web Request      ( e98:2f40)] "GET https://www.bing.com/bloomfilterfiles/ExpandedDomainsFilterGlobal.json"   
+[Network Analyzer ( e98:2f40)]   (Sid: 28) Client -> Server @ : 713 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 28) Server -> Client : 708 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 28) Server -> Client : 671939 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2f40)] Sent 671939 bytes to client @ 192.168.0.103:52347
+[Proxy Recording  ( e98:2d08)] Received response of 293 header and 271 body bytes from https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=arbitration_priority_list&version=31.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://edge.microsoft.com:443/extensionwebstorebase/v1/crx ...
+[Web Request      ( e98:2d08)] "GET https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=arbitration_priority_list&version=31.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362"   
+[Network Analyzer ( e98:2d08)]   (Sid: 29) Client -> Server @ : 558 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 29) Server -> Client : 310 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 29) Server -> Client : 271 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2d08)] Sent 271 bytes to client @ 192.168.0.103:52343
+[Proxy Recording  ( e98:3f60)] Received response of 377 header and 426 body bytes from https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6
+[Proxy Recording  ( e98:3f60)] Sent 426 bytes to client @ 192.168.0.103:52362
+[Proxy Recording  ( e98:1970)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:3e78)] Received response of 572 header and 252 body bytes from https://clients2.google.com:443/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc
+[Web Request      ( e98:3e78)] "GET https://clients2.google.com/service/update2/crx?os=win&arch=x64&os_arch=x86_64&prod=chromiumcrx&prodchannel=&prodversion=140.0.3485.54&lang=ru&acceptformat=crx3,puff&x=id%3Dhjfhbdephncmhdmomijibpmfiodgjkmm%26v%3D0.0.0.0%26installedby%3Dinternal%26uc"   
+[Network Analyzer ( e98:3e78)]   (Sid: 30) Client -> Server @ : 787 bytes (SSL)(Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Received response of 459 header and 161 body bytes from https://edge.microsoft.com:443/extensionwebstorebase/v1/crx
+[Network Analyzer ( e98:3e78)]   (Sid: 30) Server -> Client : 561 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 30) Server -> Client : 252 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 252 bytes to client @ 192.168.0.103:52341
+[Network Analyzer ( e98:17fc)]   (Sid: 31) Client -> Server @ : 911 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:17fc)] "POST https://edge.microsoft.com/extensionwebstorebase/v1/crx"   
+[Network Analyzer ( e98:17fc)]   (Sid: 31) Client -> Server @ : 941 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 31) Server -> Client : 476 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 31) Server -> Client : 161 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Sent 161 bytes to client @ 192.168.0.103:52342
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:30e0)] Received response of 558 header and 142 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Network Analyzer ( e98:30e0)]   (Sid: 32) Client -> Server @ : 2947 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:30e0)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer ( e98:30e0)]   (Sid: 32) Client -> Server @ : 1266 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 32) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 32) Server -> Client : 142 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:30e0)] Sent 142 bytes to client @ 192.168.0.103:52393
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52404
+[Proxy Recording  ( e98:1970)] Received response of 1317 header and 4380 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      ( e98:1970)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer ( e98:1970)]   (Sid: 33) Client -> Server @ : 1972 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 33) Server -> Client : 1306 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 33) Server -> Client : 4380 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 4380 bytes to client @ 192.168.0.103:52360
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52407
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52410
+[Proxy Recording  ( e98:4008)] Received response of 557 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Web Request      ( e98:4008)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer ( e98:4008)]   (Sid: 34) Client -> Server @ : 2043 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 34) Server -> Client : 546 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 34) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 1714 bytes to client @ 192.168.0.103:52361
+[Proxy Recording  ( e98:1970)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52415
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://login.live.com:443/ppsecure/GetUserKeyData.srf ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://login.live.com:443/ppsecure/GetUserKeyData.srf ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://login.live.com:443/RST2.srf ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[Proxy Recording  ( e98:1970)] Received response of 1316 header and 4382 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      ( e98:1970)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer ( e98:1970)]   (Sid: 35) Client -> Server @ : 1948 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 35) Server -> Client : 1305 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 35) Server -> Client : 4382 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 4382 bytes to client @ 192.168.0.103:52407
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens ...
+[Proxy Recording.Error ( e98:42c4)] Failed to connect to server https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens.
+Message=ProtocolError, status=Удаленный сервер возвратил ошибку: (403) Запрещено.
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:42c4)] Checking if server request client certificate...
+
+[Proxy Recording.Error ( e98:42c4)] Checking for client cert request**********
+[Proxy Recording  ( e98:2d08)] Received response of 551 header and 755 body bytes from https://login.live.com:443/ppsecure/GetUserKeyData.srf
+[Network Analyzer ( e98:2d08)]   (Sid: 36) Client -> Server @ : 1279 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:2d08)] "POST https://login.live.com/ppsecure/GetUserKeyData.srf"   
+[Network Analyzer ( e98:2d08)]   (Sid: 36) Client -> Server @ : 1309 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 36) Server -> Client : 568 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 36) Server -> Client : 755 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2d08)] Sent 755 bytes to client @ 192.168.0.103:52404
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52422
+[Proxy Recording  ( e98:3f60)] Received response of 557 header and 17937 body bytes from https://login.live.com:443/RST2.srf
+[Proxy Recording  ( e98:3f60)] Sent 17937 bytes to client @ 192.168.0.103:52410
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52425
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52426
+[Proxy Recording  ( e98:42a4)] Received response of 558 header and 997 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Network Analyzer ( e98:42a4)]   (Sid: 37) Client -> Server @ : 2946 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:42a4)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer ( e98:42a4)]   (Sid: 37) Client -> Server @ : 400 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 37) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 37) Server -> Client : 997 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 997 bytes to client @ 192.168.0.103:52422
+[Proxy Recording  ( e98:42c4)] Received response of 235 header and 1484 body bytes from https://paymentinstruments.mp.microsoft.com:443/v7.0/users/me/networktokens/tokens
+[Web Request      ( e98:42c4)] "GET https://paymentinstruments.mp.microsoft.com/v7.0/users/me/networktokens/tokens"   
+[Network Analyzer ( e98:42c4)]   (Sid: 38) Client -> Server @ : 2067 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 38) Server -> Client : 259 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 38) Server -> Client : 1484 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42c4)] Sent 1484 bytes to client @ 192.168.0.103:52415
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while trying to connect to https://yandex.ru:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error ( e98:17fc)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:4008)] Trying to connect to https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings ...
+[Proxy Recording  ( e98:4008)] Received response of 573 header and 377 body bytes from https://graph.microsoft.com:443/beta/me/settings/regionalAndLanguageSettings
+[Web Request      ( e98:4008)] "GET https://graph.microsoft.com/beta/me/settings/regionalAndLanguageSettings"   
+[Network Analyzer ( e98:4008)]   (Sid: 39) Client -> Server @ : 1993 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 39) Server -> Client : 562 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 39) Server -> Client : 377 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 377 bytes to client @ 192.168.0.103:52425
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52451
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://worldtimeapi.org:443/api/ip ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://worldtimeapi.org:443/api/ip ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52464
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D ...
+[Proxy Recording  ( e98:3f60)] Received response of 824 header and 243 body bytes from https://worldtimeapi.org:443/api/ip
+[Web Request      ( e98:3f60)] "GET https://worldtimeapi.org/api/ip"   
+[Network Analyzer ( e98:3f60)]   (Sid: 40) Client -> Server @ : 614 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 40) Server -> Client : 841 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 40) Server -> Client : 243 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 243 bytes to client @ 192.168.0.103:52451
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52471
+[Proxy Recording  ( e98:3e78)] Received response of 558 header and 104 body bytes from https://edge.microsoft.com:443/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D
+[Network Analyzer ( e98:3e78)]   (Sid: 41) Client -> Server @ : 2946 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:3e78)] "POST https://edge.microsoft.com/sync/v1/feeds/me/syncEntities/command/?client=Chromium&client_id=36QTbK7OEzyNS6Os94wS%2Bw%3D%3D"   
+[Network Analyzer ( e98:3e78)]   (Sid: 41) Client -> Server @ : 754 bytes (SSL)(Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/login ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/login ...
+[Network Analyzer ( e98:3e78)]   (Sid: 41) Server -> Client : 547 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 41) Server -> Client : 104 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 104 bytes to client @ 192.168.0.103:52464
+[Proxy Recording  ( e98:42a4)] Received response of 1898 header and 0 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/login
+[Network Analyzer ( e98:42a4)]   (Sid: 42) Client -> Server @ : 727 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:42a4)] "POST https://dev-boomq.pflb.ru/auth-srv/login"   
+[Network Analyzer ( e98:42a4)]   (Sid: 42) Client -> Server @ : 367 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 42) Server -> Client : 1913 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 0 bytes to client @ 192.168.0.103:52471
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52474
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52475
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52476
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52483
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://dev-boomq.pflb.ru:443/config.json ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://dev-boomq.pflb.ru:443/config.json ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://dev-boomq.pflb.ru:443/project-srv/modelSchema ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg ...
+[Proxy Recording  ( e98:17fc)] Received response of 264 header and 285 body bytes from https://dev-boomq.pflb.ru:443/config.json
+[Web Request      ( e98:17fc)] "GET https://dev-boomq.pflb.ru/config.json"   
+[Network Analyzer ( e98:17fc)]   (Sid: 43) Client -> Server @ : 2008 bytes (SSL)(Service=HTTP)
+[Proxy Recording  ( e98:1970)] Received response of 475 header and 173 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/user
+[Network Analyzer ( e98:17fc)]   (Sid: 43) Server -> Client : 281 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 43) Server -> Client : 285 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Sent 285 bytes to client @ 192.168.0.103:52474
+[Web Request      ( e98:1970)] "GET https://dev-boomq.pflb.ru/auth-srv/user"   
+[Network Analyzer ( e98:1970)]   (Sid: 44) Client -> Server @ : 2010 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 44) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 44) Server -> Client : 173 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 173 bytes to client @ 192.168.0.103:52476
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52486
+[Proxy Recording  ( e98:34f4)] Received response of 438 header and 66848 body bytes from https://dev-boomq.pflb.ru:443/project-srv/modelSchema
+[Proxy Recording  ( e98:3f60)] Received response of 262 header and 4045 body bytes from https://dev-boomq.pflb.ru:443/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Web Request      ( e98:34f4)] "GET https://dev-boomq.pflb.ru/project-srv/modelSchema"   
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/identityProvider ...
+[Network Analyzer ( e98:34f4)]   (Sid: 45) Client -> Server @ : 2020 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid: 45) Server -> Client : 425 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:34f4)]   (Sid: 45) Server -> Client : 66848 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:34f4)] Sent 66848 bytes to client @ 192.168.0.103:52475
+[Web Request      ( e98:3f60)] "GET https://dev-boomq.pflb.ru/static/media/en.b1acfc6b06bfe6e29bfbfc06d09d8177.svg"   
+[Network Analyzer ( e98:3f60)]   (Sid: 46) Client -> Server @ : 1382 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 46) Server -> Client : 279 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 46) Server -> Client : 4045 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 4045 bytes to client @ 192.168.0.103:52483
+[Proxy Recording  ( e98:42a4)] Received response of 475 header and 2 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/identityProvider
+[Web Request      ( e98:42a4)] "GET https://dev-boomq.pflb.ru/auth-srv/identityProvider"   
+[Network Analyzer ( e98:42a4)]   (Sid: 47) Client -> Server @ : 2022 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 47) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 47) Server -> Client : 2 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 2 bytes to client @ 192.168.0.103:52486
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52489
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?size=2 ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team?size=2 ...
+[Proxy Recording  ( e98:2f40)] Received response of 475 header and 551 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team?size=2
+[Web Request      ( e98:2f40)] "GET https://dev-boomq.pflb.ru/auth-srv/team?size=2"   
+[Network Analyzer ( e98:2f40)]   (Sid: 48) Client -> Server @ : 2017 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 48) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2f40)]   (Sid: 48) Server -> Client : 551 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2f40)] Sent 551 bytes to client @ 192.168.0.103:52489
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52492
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22 ...
+[Proxy Recording  ( e98:3e78)] Received response of 2893 header and 293 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/teamMember/teamContext?teamId=22
+[Web Request      ( e98:3e78)] "GET https://dev-boomq.pflb.ru/auth-srv/teamMember/teamContext?teamId=22"   
+[Network Analyzer ( e98:3e78)]   (Sid: 49) Client -> Server @ : 2038 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 49) Server -> Client : 2880 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 49) Server -> Client : 293 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 293 bytes to client @ 192.168.0.103:52492
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52495
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52497
+[Proxy Recording  ( e98:4008)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  ( e98:2428)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/user ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52501
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52502
+[Proxy Recording  ( e98:4008)] Received response of 363 header and 531 body bytes from https://dev-boomq.pflb.ru:443/test-runner-srv/testRunner?sort=id,desc
+[Web Request      ( e98:4008)] "GET https://dev-boomq.pflb.ru/test-runner-srv/testRunner?sort=id,desc"   
+[Network Analyzer ( e98:4008)]   (Sid: 50) Client -> Server @ : 2517 bytes (SSL)(Service=HTTP)
+[Proxy Recording  ( e98:2428)] Received response of 475 header and 173 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/user
+[Network Analyzer ( e98:4008)]   (Sid: 50) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 50) Server -> Client : 531 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 531 bytes to client @ 192.168.0.103:52495
+[Network Analyzer ( e98:2428)]   (Sid: 51) Client -> Server @ : 2578 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:2428)] "PUT https://dev-boomq.pflb.ru/auth-srv/user"   
+[Network Analyzer ( e98:2428)]   (Sid: 51) Client -> Server @ : 92 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 51) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2428)]   (Sid: 51) Server -> Client : 173 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2428)] Sent 173 bytes to client @ 192.168.0.103:52497
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52507
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://dev-boomq.pflb.ru:443/auth-srv/team/22 ...
+[Proxy Recording  ( e98:2d08)] Received response of 475 header and 237 body bytes from https://dev-boomq.pflb.ru:443/auth-srv/team/22
+[Web Request      ( e98:2d08)] "GET https://dev-boomq.pflb.ru/auth-srv/team/22"   
+[Network Analyzer ( e98:2d08)]   (Sid: 52) Client -> Server @ : 2494 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 52) Server -> Client : 462 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:2d08)]   (Sid: 52) Server -> Client : 237 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:2d08)] Sent 237 bytes to client @ 192.168.0.103:52507
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:17fc)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  ( e98:30e0)] Trying to connect to https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json ...
+[Proxy Recording  ( e98:17fc)] Received response of 257 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      ( e98:17fc)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-4776165001487966812?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer ( e98:17fc)]   (Sid: 53) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 53) Server -> Client : 274 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:17fc)]   (Sid: 53) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:17fc)] Sent 20 bytes to client @ 192.168.0.103:52502
+[Proxy Recording  ( e98:30e0)] Received response of 494 header and 670 body bytes from https://xpaycdn-prod.azureedge.net:443/json/card-roaming/zipcode.json
+[Web Request      ( e98:30e0)] "GET https://xpaycdn-prod.azureedge.net/json/card-roaming/zipcode.json"   
+[Network Analyzer ( e98:30e0)]   (Sid: 54) Client -> Server @ : 471 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 54) Server -> Client : 483 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:30e0)]   (Sid: 54) Server -> Client : 670 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:30e0)] Sent 670 bytes to client @ 192.168.0.103:52501
+[User action                 ] EndTransactionEvent UC_02_TR_01_login [Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52526
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52527
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52528
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52529
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52530
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://substrate.office.com:443/imageb2/v1.0/me/image/$value ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://substrate.office.com:443/imageb2/v1.0/me/image/$value ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://substrate.office.com:443/profileb2/v2.0/me/V1Profile ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json ...
+[Proxy Recording  ( e98:1970)] Trying to connect to https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json ...
+[Proxy Recording  ( e98:3f60)] Received response of 1199 header and 33600 body bytes from https://substrate.office.com:443/imageb2/v1.0/me/image/$value
+[Web Request      ( e98:3f60)] "GET https://substrate.office.com/imageb2/v1.0/me/image/$value"   
+[Network Analyzer ( e98:3f60)]   (Sid: 55) Client -> Server @ : 1856 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 55) Server -> Client : 1216 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3f60)]   (Sid: 55) Server -> Client : 33600 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3f60)] Sent 33600 bytes to client @ 192.168.0.103:52530
+[Proxy Recording  ( e98:3e78)] Received response of 1317 header and 4382 body bytes from https://substrate.office.com:443/profileb2/v2.0/me/V1Profile
+[Web Request      ( e98:3e78)] "GET https://substrate.office.com/profileb2/v2.0/me/V1Profile"   
+[Network Analyzer ( e98:3e78)]   (Sid: 56) Client -> Server @ : 1948 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 56) Server -> Client : 1306 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:3e78)]   (Sid: 56) Server -> Client : 4382 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3e78)] Sent 4382 bytes to client @ 192.168.0.103:52529
+[Proxy Recording  ( e98:1970)] Received response of 712 header and 101 body bytes from https://edge-consumer-static.azureedge.net:443/mouse-gesture/config.json
+[Web Request      ( e98:1970)] "GET https://edge-consumer-static.azureedge.net/mouse-gesture/config.json"   
+[Network Analyzer ( e98:1970)]   (Sid: 57) Client -> Server @ : 432 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 57) Server -> Client : 729 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:1970)]   (Sid: 57) Server -> Client : 101 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:1970)] Sent 101 bytes to client @ 192.168.0.103:52528
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52563
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52564
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52565
+[Proxy Recording.Error ( e98:4008)] Exception is caught while trying to connect to https://play.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error ( e98:4008)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52570
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while trying to connect to https://play.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error ( e98:3f60)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52571
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while trying to connect to https://waa-pa.clients6.google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52575
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping ...
+[Proxy Recording  ( e98:3f60)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  ( e98:2d08)] Trying to connect to https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping ...
+[Proxy Recording  ( e98:3e78)] Trying to connect to https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json ...
+[Proxy Recording  ( e98:2d08)] Received response of 1789 header and 22 body bytes from https://waa-pa.clients6.google.com:443/$rpc/google.internal.waa.v1.Waa/Ping
+[Proxy Recording  ( e98:2d08)] Sent 22 bytes to client @ 192.168.0.103:52575
+[Proxy Recording  ( e98:3f60)] Received response of 1082 header and 131 body bytes from https://play.google.com:443/log?format=json&hasfast=true&authuser=0
+[Proxy Recording  ( e98:3e78)] Received response of 1082 header and 131 body bytes from https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json
+[Proxy Recording  ( e98:3f60)] Sent 131 bytes to client @ 192.168.0.103:52571
+[Proxy Recording  ( e98:3e78)] Sent 131 bytes to client @ 192.168.0.103:52570
+[Proxy Recording  ( e98:4220)] Trying to connect to https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/version.json ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/version.json ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52593
+[Proxy Recording  ( e98:1970)] Trying to connect to https://aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[User action                 ] StartTransactionEvent UC_02_TR_02_go_reports [Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52620
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/search ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/search ...
+[Proxy Recording  ( e98:42a4)] Received response of 363 header and 549 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report/search
+[Network Analyzer ( e98:42a4)]   (Sid: 58) Client -> Server @ : 2589 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:42a4)] "POST https://dev-boomq.pflb.ru/report-srv/report/search"   
+[Network Analyzer ( e98:42a4)]   (Sid: 58) Client -> Server @ : 95 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 58) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 58) Server -> Client : 549 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 549 bytes to client @ 192.168.0.103:52620
+[Proxy Recording.Error ( e98:2f40)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/version.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording.Error ( e98:4220)] Failed to connect to server https://inputsuggestions.msdxcdn.microsoft.com:443/_version_/config.json.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'inputsuggestions.msdxcdn.microsoft.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[User action                 ] EndTransactionEvent UC_02_TR_02_go_reports [Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52655
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52656
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:QIDx9oafGZDXLEhEIA_ElFsL9HklJ9DpXKF4LgwOJog&cup2hreq=f7724657e93d7d0e8980158a6b5ce8fb33e4a8324088b50f5546941c5f8d8777 ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:QIDx9oafGZDXLEhEIA_ElFsL9HklJ9DpXKF4LgwOJog&cup2hreq=f7724657e93d7d0e8980158a6b5ce8fb33e4a8324088b50f5546941c5f8d8777 ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json ...
+[Proxy Recording  ( e98:42a4)] Received response of 903 header and 898 body bytes from https://edge.microsoft.com:443/componentupdater/api/v1/update?cup2key=7:QIDx9oafGZDXLEhEIA_ElFsL9HklJ9DpXKF4LgwOJog&cup2hreq=f7724657e93d7d0e8980158a6b5ce8fb33e4a8324088b50f5546941c5f8d8777
+[Web Request      ( e98:42a4)] "POST https://edge.microsoft.com/componentupdater/api/v1/update?cup2key=7:QIDx9oafGZDXLEhEIA_ElFsL9HklJ9DpXKF4LgwOJog&cup2hreq=f7724657e93d7d0e8980158a6b5ce8fb33e4a8324088b50f5546941c5f8d8777"
+[Network Analyzer ( e98:42a4)]   (Sid: 59) Client -> Server @ : 1887 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 59) Client -> Server @ : 14663 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 59) Server -> Client : 920 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 59) Server -> Client : 898 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 898 bytes to client @ 192.168.0.103:52656
+[Proxy Recording  ( e98:42c4)] Received response of 523 header and 0 body bytes from https://static.edge.microsoftapp.net:443/default/cloud_config_observers.json
+[Web Request      ( e98:42c4)] "HEAD https://static.edge.microsoftapp.net/default/cloud_config_observers.json"   
+[Network Analyzer ( e98:42c4)]   (Sid: 60) Client -> Server @ : 440 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 60) Server -> Client : 540 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42c4)] Sent 0 bytes to client @ 192.168.0.103:52655
+[User action                 ] StartTransactionEvent UC_02_TR_03_Create_report [Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52711
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while trying to connect to https://yandex.ru:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error ( e98:34f4)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52714
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52715
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52716
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52717
+[Proxy Recording.Error ( e98:4220)] Exception is caught while trying to connect to https://ssl.gstatic.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52722
+[Proxy Recording.Error ( e98:4220)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED ...
+[Proxy Recording  ( e98:42c4)] Received response of 438 header and 317 body bytes from https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED
+[Web Request      ( e98:42c4)] "GET https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&displayState=FINISHED"   
+[Network Analyzer ( e98:42c4)]   (Sid: 61) Client -> Server @ : 2537 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 61) Server -> Client : 425 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 61) Server -> Client : 317 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42c4)] Sent 317 bytes to client @ 192.168.0.103:52715
+[Proxy Recording  ( e98:4008)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-6139090777862091479?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-6139090777862091479?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=sde7tipci1xj ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=sde7tipci1xj ...
+[Proxy Recording  ( e98:4008)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-6139090777862091479?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      ( e98:4008)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-6139090777862091479?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer ( e98:4008)]   (Sid: 62) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 62) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 62) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 20 bytes to client @ 192.168.0.103:52716
+[Proxy Recording  ( e98:42a4)] Received response of 551 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Web Request      ( e98:42a4)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer ( e98:42a4)]   (Sid: 63) Client -> Server @ : 2019 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 63) Server -> Client : 540 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42a4)]   (Sid: 63) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42a4)] Sent 1714 bytes to client @ 192.168.0.103:52717
+[Proxy Recording  ( e98:34f4)] Received response of 740 header and 43 body bytes from https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=sde7tipci1xj
+[Proxy Recording  ( e98:34f4)] Sent 43 bytes to client @ 192.168.0.103:52722
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52739
+[Proxy Recording  ( e98:4008)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3789360770530546080?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3789360770530546080?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4008)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/-3789360770530546080?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      ( e98:4008)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/-3789360770530546080?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer ( e98:4008)]   (Sid: 64) Client -> Server @ : 493 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 64) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4008)]   (Sid: 64) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4008)] Sent 20 bytes to client @ 192.168.0.103:52739
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52752
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52753
+[Proxy Recording.Error ( e98:42c4)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=gyotx06s4t6v ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=gyotx06s4t6v ...
+[Proxy Recording  ( e98:34f4)] Received response of 740 header and 43 body bytes from https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=gyotx06s4t6v
+[Proxy Recording  ( e98:34f4)] Sent 43 bytes to client @ 192.168.0.103:52753
+[Proxy Recording.Error ( e98:42c4)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording.Error ( e98:42c4)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52766
+[Proxy Recording.Error ( e98:4220)] Exception is caught while trying to connect to https://tube.pflb.ru:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52771
+[Proxy Recording.Error ( e98:4220)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:34f4)] Trying to connect to https://tube.pflb.ru:443/tracker/socket ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52780
+[Proxy Recording  ( e98:2f40)] Trying to connect to https://aks-prod-westeurope.access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52798
+[Proxy Recording  ( e98:4220)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/617361579749688837?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4220)] Trying to connect to https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/617361579749688837?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2 ...
+[Proxy Recording  ( e98:4220)] Received response of 258 header and 20 body bytes from https://edge.microsoft.com:443/autofillservice/core/page/-5404104625039984836/617361579749688837?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2
+[Web Request      ( e98:4220)] "GET https://edge.microsoft.com/autofillservice/core/page/-5404104625039984836/617361579749688837?GroupingThreshold=60&PasswordFieldThreshold=60&UnknownTypeThreshold=98&CIdAlgoVersion=2"   
+[Network Analyzer ( e98:4220)]   (Sid: 65) Client -> Server @ : 491 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 65) Server -> Client : 275 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4220)]   (Sid: 65) Server -> Client : 20 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4220)] Sent 20 bytes to client @ 192.168.0.103:52798
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52812
+[Proxy Recording.Error ( e98:42c4)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52813
+[Proxy Recording  ( e98:4008)] Trying to connect to https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json ...
+[Proxy Recording  ( e98:4008)] Trying to connect to https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json ...
+[Proxy Recording  ( e98:4008)] Received response of 1082 header and 131 body bytes from https://play.google.com:443/log?hasfast=true&auth=SAPISIDHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID1PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d+SAPISID3PHASH+a0e970dfb09867c0b8a4ee1e22c0f13390cd029d&authuser=0&format=json
+[Proxy Recording  ( e98:4008)] Sent 131 bytes to client @ 192.168.0.103:52813
+[Proxy Recording.Error ( e98:42c4)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording.Error ( e98:42c4)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52838
+[Proxy Recording  ( e98:4008)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:4008)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52841
+[Proxy Recording  ( e98:42a4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:42a4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error ( e98:42a4)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:4008)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  ( e98:4008)] Sent 22 bytes to client @ 192.168.0.103:52838
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59323
+[Proxy Recording  ( e98:4220)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:4220)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error ( e98:4220)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59330
+[Proxy Recording  ( e98:34f4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:34f4)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59331
+[Proxy Recording.Error ( e98:34f4)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:2f40)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:2f40)] Trying to connect to http://ipv6.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording.Error ( e98:2f40)] Failed to connect to server http://ipv6.msftconnecttest.com/connecttest.txt.
+Message=NameResolutionFailure, status=Невозможно разрешить удаленное имя: 'ipv6.msftconnecttest.com'
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59332
+[Proxy Recording  ( e98:4220)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59333
+[Proxy Recording  ( e98:4220)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:4008)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:4008)] Trying to connect to http://www.msftconnecttest.com/connecttest.txt ...
+[Proxy Recording  ( e98:4220)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  ( e98:4220)] Sent 22 bytes to client @ 192.168.0.103:59332
+[Proxy Recording  ( e98:4008)] Received response of 153 header and 22 body bytes from http://www.msftconnecttest.com/connecttest.txt
+[Proxy Recording  ( e98:4008)] Sent 22 bytes to client @ 192.168.0.103:59333
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:59362
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NzQ4MjU2MzIzOSIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:42c4)] Trying to connect to https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NzQ4MjU2MzIzOSIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:42c4)] Received response of 308 header and 49 body bytes from https://edge.microsoft.com:443/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NzQ4MjU2MzIzOSIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362
+[Web Request      ( e98:42c4)] "GET https://edge.microsoft.com/extensionrevocation/v1/threatListUpdates:fetch?req=ChcKBm1zZWRnZRINMTQwLjAuMzQ4NS41NBobCAEQCBoNMTc1NzQ4MjU2MzIzOSIEIAEgAigEIgIIAQ==&ct=application/x-protobuf&key=d414dd4f9db345fa8003e32adc81b362"   
+[Network Analyzer ( e98:42c4)]   (Sid: 66) Client -> Server @ : 751 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 66) Server -> Client : 297 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:42c4)]   (Sid: 66) Server -> Client : 49 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:42c4)] Sent 49 bytes to client @ 192.168.0.103:59362
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52525
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52526
+[Proxy Recording.Error ( e98:4904)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:4984)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  ( e98:4984)] Trying to connect to https://play.google.com:443/log?format=json&hasfast=true&authuser=0 ...
+[Proxy Recording  ( e98:4984)] Received response of 1082 header and 131 body bytes from https://play.google.com:443/log?format=json&hasfast=true&authuser=0
+[Proxy Recording  ( e98:4984)] Sent 131 bytes to client @ 192.168.0.103:52526
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52531
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52532
+[Proxy Recording.Error ( e98:4904)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52533
+[Proxy Recording.Error ( e98:4904)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording.Error ( e98:4984)] Exception is caught while trying to connect to https://beacons.gcp.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52538
+[Proxy Recording.Error ( e98:4984)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52539
+[Proxy Recording.Error ( e98:4934)] Exception is caught while trying to connect to https://google.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52543
+[Proxy Recording.Error ( e98:4934)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52546
+[Proxy Recording  ( e98:4914)] Trying to connect to https://beacons.gcp.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording  ( e98:4964)] Empty http command received from client's ssl connection
+[Proxy Recording.Error ( e98:4984)] Exception is caught while trying to connect to https://b1.nel.goog:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52555
+[Proxy Recording.Error ( e98:4984)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:4914)] Exception is caught while connecting to https://beacons.gcp.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://google.com:443/domainreliability/upload ...
+[Proxy Recording  ( e98:4934)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:4934)] Trying to connect to https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments ...
+[Proxy Recording  ( e98:4934)] Received response of 557 header and 1714 body bytes from https://paymentinstruments.mp.microsoft.com:443/v6.0/users/me/paymentInstruments
+[Proxy Recording  ( e98:497c)] Trying to connect to https://b1.nel.goog:443/upload/1/AAx-QOspNbx8DLNzYz6PPl6Nc9f3B_pD9njC-MtXBsjLab3XsjfxeSNX-in7wxpQDmNILKNv0_QbmW8fMdMIt4ImZOtFHyA_ngN79uxoXu6vwcuwqBOeWV3zA8xDejZcGudaQ3J-_TmbgqVswfJO_xEA6ZQUvy64kFfLuQ6qSmUUr3xSU3tHGKIou-eV4SfrlfSX_6XkrsgrjnEH6ALFhICVGXk80cTN9sEyRPML ...
+[Proxy Recording  ( e98:497c)] Trying to connect to https://b1.nel.goog:443/upload/1/AAx-QOspNbx8DLNzYz6PPl6Nc9f3B_pD9njC-MtXBsjLab3XsjfxeSNX-in7wxpQDmNILKNv0_QbmW8fMdMIt4ImZOtFHyA_ngN79uxoXu6vwcuwqBOeWV3zA8xDejZcGudaQ3J-_TmbgqVswfJO_xEA6ZQUvy64kFfLuQ6qSmUUr3xSU3tHGKIou-eV4SfrlfSX_6XkrsgrjnEH6ALFhICVGXk80cTN9sEyRPML ...
+[Web Request      ( e98:4934)] "GET https://paymentinstruments.mp.microsoft.com/v6.0/users/me/paymentInstruments"   
+[Network Analyzer ( e98:4934)]   (Sid: 67) Client -> Server @ : 2019 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4934)]   (Sid: 67) Server -> Client : 546 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4934)]   (Sid: 67) Server -> Client : 1714 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4934)] Sent 1714 bytes to client @ 192.168.0.103:52546
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://google.com:443/domainreliability/upload ...
+[Proxy Recording  ( e98:4b8c)] Received response of 770 header and 0 body bytes from https://google.com:443/domainreliability/upload
+[Proxy Recording  ( e98:4b8c)] Sent 0 bytes to client @ 192.168.0.103:52543
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52568
+[Proxy Recording.Error ( e98:4964)] Exception is caught while trying to connect to https://beacons.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52571
+[Proxy Recording.Error ( e98:4964)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:497c)] Failed to connect to server https://b1.nel.goog:443/upload/1/AAx-QOspNbx8DLNzYz6PPl6Nc9f3B_pD9njC-MtXBsjLab3XsjfxeSNX-in7wxpQDmNILKNv0_QbmW8fMdMIt4ImZOtFHyA_ngN79uxoXu6vwcuwqBOeWV3zA8xDejZcGudaQ3J-_TmbgqVswfJO_xEA6ZQUvy64kFfLuQ6qSmUUr3xSU3tHGKIou-eV4SfrlfSX_6XkrsgrjnEH6ALFhICVGXk80cTN9sEyRPML.
+Message=ProtocolError, status=Удаленный сервер возвратил ошибку: (404) Не найден.
+See "https://msdn.microsoft.com/en-us/library/ms346609(v=vs.110).aspx" for details.
+[Proxy Recording  ( e98:497c)] Received response of 188 header and 1802 body bytes from https://b1.nel.goog:443/upload/1/AAx-QOspNbx8DLNzYz6PPl6Nc9f3B_pD9njC-MtXBsjLab3XsjfxeSNX-in7wxpQDmNILKNv0_QbmW8fMdMIt4ImZOtFHyA_ngN79uxoXu6vwcuwqBOeWV3zA8xDejZcGudaQ3J-_TmbgqVswfJO_xEA6ZQUvy64kFfLuQ6qSmUUr3xSU3tHGKIou-eV4SfrlfSX_6XkrsgrjnEH6ALFhICVGXk80cTN9sEyRPML
+[Proxy Recording  ( e98:497c)] Sent 1802 bytes to client @ 192.168.0.103:52555
+[Proxy Recording  ( e98:4914)] Trying to connect to https://beacons.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording.Error ( e98:4914)] Exception is caught while connecting to https://beacons.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52600
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52601
+[Proxy Recording.Error ( e98:4904)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://tube.pflb.ru:443/tracker/socket ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52608
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52611
+[Proxy Recording.Error ( e98:497c)] Exception is caught while trying to connect to https://beacons2.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording.Error ( e98:497c)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:4904)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://beacons2.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording.Error ( e98:4b8c)] Exception is caught while connecting to https://beacons2.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording.Error ( e98:4904)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52644
+[Proxy Recording  ( e98:4914)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=addressbar_uu_files.global&version=1.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:4914)] Trying to connect to https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=addressbar_uu_files.global&version=1.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362 ...
+[Proxy Recording  ( e98:4914)] Received response of 293 header and 264 body bytes from https://edge.microsoft.com:443/entityextractiontemplates/api/v1/assets/find-assets?name=addressbar_uu_files.global&version=1.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362
+[Web Request      ( e98:4914)] "GET https://edge.microsoft.com/entityextractiontemplates/api/v1/assets/find-assets?name=addressbar_uu_files.global&version=1.*.*&channel=stable&key=d414dd4f9db345fa8003e32adc81b362"   
+[Network Analyzer ( e98:4914)]   (Sid: 68) Client -> Server @ : 550 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4914)]   (Sid: 68) Server -> Client : 310 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4914)]   (Sid: 68) Server -> Client : 264 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4914)] Sent 264 bytes to client @ 192.168.0.103:52644
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52663
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52664
+[Proxy Recording.Error ( e98:497c)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:4984)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Proxy Recording  ( e98:4984)] Trying to connect to https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6 ...
+[Proxy Recording  ( e98:4984)] Received response of 377 header and 222 body bytes from https://sync.browser.yandex.net:443/sync/command/?client=Chromium&client_id=4%2B5JcQY%2FT1T0bqYg%2FN65fw%3D%3D&ya_soft=yabrowser&ui=02B9070B-FFD6-4307-8CFA-F12D85350FF6
+[Proxy Recording  ( e98:4984)] Sent 222 bytes to client @ 192.168.0.103:52664
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52673
+[Proxy Recording.Error ( e98:4934)] Exception is caught while trying to connect to https://beacons3.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52674
+[Proxy Recording.Error ( e98:4934)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording.Error ( e98:497c)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording  ( e98:4964)] Trying to connect to https://beacons3.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording.Error ( e98:4964)] Exception is caught while connecting to https://beacons3.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording.Error ( e98:497c)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52707
+[Proxy Recording.Error ( e98:4914)] Exception is caught while trying to connect to https://ssl.gstatic.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52708
+[Proxy Recording.Error ( e98:4914)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:4934)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=ljad27excmdb ...
+[Proxy Recording  ( e98:4934)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=ljad27excmdb ...
+[Proxy Recording  ( e98:4934)] Received response of 740 header and 43 body bytes from https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=ljad27excmdb
+[Proxy Recording  ( e98:4934)] Sent 43 bytes to client @ 192.168.0.103:52708
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52713
+[Proxy Recording.Error ( e98:4984)] Exception is caught while trying to connect to https://beacons4.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52714
+[Proxy Recording.Error ( e98:4984)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:497c)] Trying to connect to https://beacons4.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording.Error ( e98:497c)] Exception is caught while connecting to https://beacons4.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52736
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52737
+[Proxy Recording.Error ( e98:4964)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=mt5y1ccy3du7 ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=mt5y1ccy3du7 ...
+[Proxy Recording  ( e98:3c90)] Received response of 740 header and 43 body bytes from https://ssl.gstatic.com:443/docs/common/netcheck.gif?zx=mt5y1ccy3du7
+[Proxy Recording  ( e98:3c90)] Sent 43 bytes to client @ 192.168.0.103:52737
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52740
+[Proxy Recording.Error ( e98:4964)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording.Error ( e98:4914)] Exception is caught while trying to connect to https://beacons5.gvt2.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52745
+[Proxy Recording.Error ( e98:4914)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:4904)] Trying to connect to https://beacons5.gvt2.com:443/domainreliability/upload ...
+[Proxy Recording.Error ( e98:4904)] Exception is caught while connecting to https://beacons5.gvt2.com:443/domainreliability/upload, message=Базовое соединение закрыто: Непредвиденная ошибка при передаче.
+[Proxy Recording.Error ( e98:4964)] Получено непредвиденное сообщение или оно имеет неправильный формат
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52796
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52797
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 130 header and 124 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 124 bytes to client @ 192.168.0.103:52797
+[Proxy Recording.Error ( e98:497c)] Exception is caught while trying to connect to https://149.154.167.35:443, message=Сбой установки соединения из-за неожиданного формата пакета.
+[Proxy Recording.Error ( e98:497c)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52806
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 130 header and 104 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 104 bytes to client @ 192.168.0.103:52806
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52809
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52810
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52811
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52812
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 132 header and 15992 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Sent 15992 bytes to client @ 192.168.0.103:52810
+[Proxy Recording  ( e98:4b8c)] Received response of 130 header and 168 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 130 header and 168 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 168 bytes to client @ 192.168.0.103:52809
+[Proxy Recording  ( e98:497c)] Sent 168 bytes to client @ 192.168.0.103:52811
+[Proxy Recording  ( e98:4964)] Received response of 130 header and 168 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 168 bytes to client @ 192.168.0.103:52812
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52817
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 88 bytes to client @ 192.168.0.103:52817
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52818
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52818
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52819
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52819
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52820
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 88 bytes to client @ 192.168.0.103:52820
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52823
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52823
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52826
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52826
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52827
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 88 bytes to client @ 192.168.0.103:52827
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52828
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52828
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52829
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52829
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52830
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 88 bytes to client @ 192.168.0.103:52830
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52831
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52831
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52832
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52832
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52833
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Sent 88 bytes to client @ 192.168.0.103:52833
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52834
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52834
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52837
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52837
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52840
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52840
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52841
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52841
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52843
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52843
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52844
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52845
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52844
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52850
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report ...
+[Proxy Recording  ( e98:4b8c)] Received response of 363 header and 242 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report
+[Network Analyzer ( e98:4b8c)]   (Sid: 69) Client -> Server @ : 2612 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:4b8c)] "POST https://dev-boomq.pflb.ru/report-srv/report"   
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Network Analyzer ( e98:4b8c)]   (Sid: 69) Client -> Server @ : 1056 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4b8c)]   (Sid: 69) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4b8c)]   (Sid: 69) Server -> Client : 242 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4b8c)] Sent 242 bytes to client @ 192.168.0.103:52845
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52850
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52851
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52852
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168 ...
+[Proxy Recording  ( e98:4904)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168 ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52852
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52855
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 363 header and 242 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report/1168
+[Web Request      ( e98:4904)] "GET https://dev-boomq.pflb.ru/report-srv/report/1168"   
+[Network Analyzer ( e98:4904)]   (Sid: 70) Client -> Server @ : 2504 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4904)]   (Sid: 70) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4904)]   (Sid: 70) Server -> Client : 242 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4904)] Sent 242 bytes to client @ 192.168.0.103:52851
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52856
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4914)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168/content ...
+[Proxy Recording  ( e98:4914)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168/content ...
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52855
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52859
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Received response of 363 header and 985 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report/1168/content
+[Web Request      ( e98:4914)] "GET https://dev-boomq.pflb.ru/report-srv/report/1168/content"   
+[Network Analyzer ( e98:4914)]   (Sid: 71) Client -> Server @ : 2512 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4914)]   (Sid: 71) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4914)]   (Sid: 71) Server -> Client : 985 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4914)] Sent 985 bytes to client @ 192.168.0.103:52856
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52860
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52859
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52863
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED ...
+[Proxy Recording  ( e98:4904)] Trying to connect to https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52864
+[Proxy Recording  ( e98:4904)] Received response of 438 header and 317 body bytes from https://dev-boomq.pflb.ru:443/test-srv/test?sort=createDate,desc&displayState=FINISHED
+[Web Request      ( e98:4904)] "GET https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&displayState=FINISHED"   
+[Network Analyzer ( e98:4904)]   (Sid: 72) Client -> Server @ : 2538 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4904)]   (Sid: 72) Server -> Client : 425 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4904)]   (Sid: 72) Server -> Client : 317 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4904)] Sent 317 bytes to client @ 192.168.0.103:52860
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52863
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52865
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52865
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52866
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52866
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52867
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52867
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52868
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52868
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52869
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52869
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52870
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52870
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52873
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52873
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52874
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52874
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52877
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52877
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52878
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52878
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52879
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52879
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52880
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52880
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52881
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52881
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52886
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52886
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52889
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4914)] Trying to connect to https://access-point.cloudmessaging.edge.microsoft.com:443/ ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52889
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52892
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52892
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52893
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52893
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52894
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52894
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52895
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52895
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52896
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52896
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52897
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52897
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52898
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52898
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52899
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52899
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52900
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52900
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52901
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52901
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52902
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52902
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52903
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52903
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52906
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52906
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52909
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52909
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52910
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52910
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52911
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52911
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52914
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52914
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52915
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52915
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52916
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52917
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168 ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/1168 ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52916
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52920
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 322 header and 0 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report/1168
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52921
+[Network Analyzer ( e98:3c90)]   (Sid: 73) Client -> Server @ : 2593 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:3c90)] "PUT https://dev-boomq.pflb.ru/report-srv/report/1168"   
+[Network Analyzer ( e98:3c90)]   (Sid: 73) Client -> Server @ : 1056 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:3c90)]   (Sid: 73) Server -> Client : 337 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:3c90)] Sent 0 bytes to client @ 192.168.0.103:52917
+[Proxy Recording.Error ( e98:4964)] Exception is caught while trying to connect to https://tube.pflb.ru:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52922
+[Proxy Recording.Error ( e98:4964)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52920
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52927
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to https://tube.pflb.ru:443/tracker/socket ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52927
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52930
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52930
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52933
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52934
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52933
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52935
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52935
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52936
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording.Error ( e98:4904)] Exception is caught while trying to connect to https://beacons5.gvt3.com:443, message=Аутентификация не пройдена из-за закрытия транспортного потока удаленной стороной.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52937
+[Proxy Recording.Error ( e98:4904)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52936
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52938
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52938
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52941
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52941
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52942
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://beacons5.gvt3.com:443/domainreliability/upload ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52942
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52945
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52945
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52946
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Trying to connect to https://beacons5.gvt3.com:443/domainreliability/upload ...
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52946
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52947
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 770 header and 0 body bytes from https://beacons5.gvt3.com:443/domainreliability/upload
+[Proxy Recording  ( e98:4b8c)] Sent 0 bytes to client @ 192.168.0.103:52937
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52947
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52948
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52948
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52951
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52951
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52954
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52954
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52955
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52955
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52956
+[Proxy Recording.Error ( e98:4904)] Exception is caught while trying to connect to https://149.154.167.35:443, message=Сбой установки соединения из-за неожиданного формата пакета.
+[Proxy Recording.Error ( e98:4904)] Exception is caught while connecting to , message=Поток был недоступен для чтения.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52957
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 130 header and 168 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 168 bytes to client @ 192.168.0.103:52957
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52958
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52959
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52959
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52958
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52960
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52960
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52961
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52961
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52964
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52964
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52967
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52967
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52968
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52968
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52969
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52969
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52970
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52970
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52971
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52971
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52972
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52972
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52973
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52973
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52974
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52974
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52975
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52975
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52976
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[User action                 ] EndTransactionEvent UC_02_TR_03_Create_report [Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52976
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52977
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52977
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52978
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:3c90)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:3c90)] Sent 88 bytes to client @ 192.168.0.103:52978
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52979
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:497c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:497c)] Sent 88 bytes to client @ 192.168.0.103:52979
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52982
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52982
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52983
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52986
+[Proxy Recording.Error ( e98:497c)] Cannot establish a secure connection to the application being recorded.
+Message=Ошибка вызова SSPI, см. внутреннее исключение.
+Import the LoadRunner SSL certificate to the client machine. For details, see "Use Case 3" of "https://admhelp.microfocus.com/vugen/en/2021/help/WebHelp/Content/VuGen/t_HowToRecordViaAProxy.htm".
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52987
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52983
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52990
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to https://tube.pflb.ru:443/tracker/socket ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52990
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52993
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4b8c)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4b8c)] Sent 88 bytes to client @ 192.168.0.103:52993
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52994
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52994
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52995
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52995
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52996
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4904)] Sent 88 bytes to client @ 192.168.0.103:52996
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52997
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4984)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4984)] Sent 88 bytes to client @ 192.168.0.103:52997
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52998
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4964)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4964)] Sent 88 bytes to client @ 192.168.0.103:52998
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:52999
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4934)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording.Error ( e98:497c)] Ошибка вызова SSPI, см. внутреннее исключение.
+[Proxy Recording  ( e98:4934)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording  ( e98:4934)] Sent 88 bytes to client @ 192.168.0.103:52999
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:53000
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Trying to connect to http://149.154.167.35:80/api ...
+[Proxy Recording  ( e98:4904)] Received response of 129 header and 88 body bytes from http://149.154.167.35:80/api
+[Proxy Recording.Error ( e98:4904)] Exception is caught while sending data to http://149.154.167.35:80/api, message=Не удается записать данные в транспортное соединение: Программа на вашем хост-компьютере разорвала установленное подключение.
+[Proxy Recording  ( e98:22bc)] Client request from @ 192.168.0.103:53003
+[Proxy Recording  ( e98:4984)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/search ...
+[Proxy Recording  ( e98:4984)] Trying to connect to https://dev-boomq.pflb.ru:443/report-srv/report/search ...
+[Proxy Recording  ( e98:4984)] Received response of 363 header and 792 body bytes from https://dev-boomq.pflb.ru:443/report-srv/report/search
+[Network Analyzer ( e98:4984)]   (Sid: 74) Client -> Server @ : 2589 bytes (SSL)(Service=HTTP)
+[Web Request      ( e98:4984)] "POST https://dev-boomq.pflb.ru/report-srv/report/search"   
+[Network Analyzer ( e98:4984)]   (Sid: 74) Client -> Server @ : 95 bytes (SSL)(Service=HTTP)
+[Network Analyzer ( e98:4984)]   (Sid: 74) Server -> Client : 350 bytes (SSL) (Service=HTTP)
+[Network Analyzer ( e98:4984)]   (Sid: 74) Server -> Client : 792 bytes (SSL) (Service=HTTP)
+[Proxy Recording  ( e98:4984)] Sent 792 bytes to client @ 192.168.0.103:53003
+[Proxy Recording.Error ( e98:497c)] Получено непредвиденное сообщение или оно имеет неправильный формат

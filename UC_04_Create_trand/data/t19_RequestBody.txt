@@ -1,0 +1,7 @@
+"{\"projectId\":2553,\"chartProfileList\":[{\"slaTypeList\":[{\"fromDate\":2,\"restrictionType\""
+":\"ERROR_RATE\",\"targetType\":\"TEST\",\"toDate\":9,\"type\":\"GENERAL_SLA_TYPE\"},{\"fromDat"
+"e\":11,\"restrictionType\":\"AVERAGE\",\"targetType\":\"TRANSACTION\",\"toDate\":28,\"type\":\""
+"TRANSACTION_SLA_TYPE\",\"threadGroupName\":\"Thread_group_qwqvje\",\"transactionName\":\"Trans"
+"action_odsxqvrhe\"},{\"fromDate\":21,\"restrictionType\":\"AVERAGE\",\"targetType\":\"TEST\",\""
+"toDate\":39,\"type\":\"GENERAL_SLA_TYPE\"}]}],\"testFilterExpressionList\":[{\"type\":\"TEST_I"
+"D_EXPRESSION\",\"testIdList\":[8275,8274]}]}"

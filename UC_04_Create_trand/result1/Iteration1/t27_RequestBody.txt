@@ -1,0 +1,5 @@
+"{"projectId":2516,"chartProfileList":[],"tableProfileList":[{"slaTypeList":[{"fromDate":2,"res"
+"trictionType":"ERROR_RATE","targetType":"TEST","toDate":9,"type":"GENERAL_SLA_TYPE"},{"fromDat"
+"e":21,"restrictionType":"AVERAGE","targetType":"TEST","toDate":39,"type":"GENERAL_SLA_TYPE"}],"
+""valueType":"VALUE"}],"testFilterExpressionList":[{"type":"TEST_ID_EXPRESSION","testIdList":[8"
+"212,8211]}]}"

@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+access-control-allow-credentials: true
+access-control-allow-origin: *
+access-control-expose-headers: 
+cache-control: max-age=0, private, must-revalidate
+content-encoding: gzip
+content-length: 242
+content-type: application/json; charset=utf-8
+cross-origin-window-policy: deny
+date: Thu, 11 Sep 2025 13:10:45 GMT
+server: Fly/2200768cb (2025-09-10)
+vary: accept-encoding
+x-content-type-options: nosniff
+x-download-options: noopen
+x-frame-options: SAMEORIGIN
+x-permitted-cross-domain-policies: none
+x-ratelimit-limit: 30
+x-ratelimit-remaining: 29
+x-ratelimit-reset: 1757599200
+x-request-from: 38.244.173.25
+x-request-id: GGQ8eQDZQE2CKGWfFrMp
+x-request-regions: a/ams;s/ams
+x-response-origin: e286ee36a59548
+x-xss-protection: 1; mode=block
+via: 1.1 fly.io
+fly-request-id: 01K4WECPWQ9EWGG8MZQWQ4HHKN-ams
+

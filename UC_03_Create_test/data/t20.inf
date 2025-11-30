@@ -1,0 +1,11 @@
+[t20]
+FileName1=t20_downloadLink.html
+URL1=https://dev-boomq.pflb.ru/project-srv/project/2535/version/3572/downloadLink
+Total=1
+ContentType=application/json
+SnapshotXmlFile=snapshot_20.xml
+RequestHeaderFile=t20_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t20_ResponseHeader.txt
+[ProtocolInfo]
+ProtocolId=QTWeb

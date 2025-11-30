@@ -1,0 +1,110 @@
+Virtual User Script started at: 11.10.2025 21:29:07
+Starting action vuser_init.
+Web Turbo Replay of LoadRunner 2021.0.0 for Windows 10; build 430 (џэт 05 2021 19:27:22)  	[MsgId: MMSG-26983]
+Run mode: HTML  	[MsgId: MMSG-26993]
+Replay user agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 Edg/140.0.0.0  	[MsgId: MMSG-26988]
+Runtime Settings file: "C:\Users\Efim\Documents\newScripts\UC_04_Create_trand\\default.cfg"  	[MsgId: MMSG-27141]
+Ending action vuser_init.
+Running Vuser...
+Starting iteration 1.
+Maximum number of concurrent connections per server: 6  	[MsgId: MMSG-26989]
+Starting action Action.
+Action.c(4): web_set_sockets_option started  	[MsgId: MMSG-26355]
+Action.c(4): web_set_sockets_option was successful  	[MsgId: MMSG-26392]
+Action.c(6): web_add_auto_header("Sec-Fetch-Site") started  	[MsgId: MMSG-26355]
+Action.c(6): web_add_auto_header("Sec-Fetch-Site") was successful  	[MsgId: MMSG-26392]
+Action.c(9): web_add_auto_header("Sec-Fetch-Mode") started  	[MsgId: MMSG-26355]
+Action.c(9): web_add_auto_header("Sec-Fetch-Mode") was successful  	[MsgId: MMSG-26392]
+Action.c(12): web_add_auto_header("Sec-Fetch-Dest") started  	[MsgId: MMSG-26355]
+Action.c(12): web_add_auto_header("Sec-Fetch-Dest") was successful  	[MsgId: MMSG-26392]
+Action.c(15): web_add_header("Sec-Fetch-User") started  	[MsgId: MMSG-26355]
+Action.c(15): web_add_header("Sec-Fetch-User") was successful  	[MsgId: MMSG-26392]
+Action.c(18): web_add_header("Upgrade-Insecure-Requests") started  	[MsgId: MMSG-26355]
+Action.c(18): web_add_header("Upgrade-Insecure-Requests") was successful  	[MsgId: MMSG-26392]
+Action.c(21): web_add_header("sec-ch-ua") started  	[MsgId: MMSG-26355]
+Action.c(21): web_add_header("sec-ch-ua") was successful  	[MsgId: MMSG-26392]
+Action.c(24): web_add_header("sec-ch-ua-mobile") started  	[MsgId: MMSG-26355]
+Action.c(24): web_add_header("sec-ch-ua-mobile") was successful  	[MsgId: MMSG-26392]
+Action.c(27): web_add_header("sec-ch-ua-platform") started  	[MsgId: MMSG-26355]
+Action.c(27): web_add_header("sec-ch-ua-platform") was successful  	[MsgId: MMSG-26392]
+Action.c(31): Notify: Transaction "UC_04_Global_Transaction" started.
+Action.c(33): Notify: Transaction "UC_04_TR_01_login" started.
+Action.c(35): web_add_header("Origin") started  	[MsgId: MMSG-26355]
+Action.c(35): web_add_header("Origin") was successful  	[MsgId: MMSG-26392]
+Action.c(38): web_add_auto_header("Sec-Fetch-Dest") started  	[MsgId: MMSG-26355]
+Action.c(38): web_add_auto_header("Sec-Fetch-Dest") was successful  	[MsgId: MMSG-26392]
+Action.c(41): web_add_auto_header("Sec-Fetch-Mode") started  	[MsgId: MMSG-26355]
+Action.c(41): web_add_auto_header("Sec-Fetch-Mode") was successful  	[MsgId: MMSG-26392]
+Action.c(44): web_add_auto_header("Sec-Fetch-Site") started  	[MsgId: MMSG-26355]
+Action.c(44): web_add_auto_header("Sec-Fetch-Site") was successful  	[MsgId: MMSG-26392]
+Action.c(47): web_add_header("X-Client-Date") started  	[MsgId: MMSG-26355]
+Action.c(47): web_add_header("X-Client-Date") was successful  	[MsgId: MMSG-26392]
+Action.c(50): web_url("dev-boomq.pflb.ru") started  	[MsgId: MMSG-26355]
+Action.c(50): Redirecting "http://dev-boomq.pflb.ru/" (redirection depth is 0)  	[MsgId: MMSG-26694]
+Action.c(50): To location "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26693]
+Action.c(50): Found resource "https://dev-boomq.pflb.ru/static/js/main.cddf1824.js" in HTML "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26659]
+Action.c(50): Found resource "https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css" in HTML "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26659]
+Action.c(50): web_url("dev-boomq.pflb.ru") was successful, 3626356 body bytes, 1036 header bytes  	[MsgId: MMSG-26386]
+Action.c(60): web_url("dev-boomq.pflb.ru_2") started  	[MsgId: MMSG-26355]
+Action.c(60): Retrieving data from cache for "https://dev-boomq.pflb.ru/"  	[MsgId: MMSG-26558]
+Action.c(60): Resource "https://dev-boomq.pflb.ru/static/js/main.cddf1824.js" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Action.c(60): Resource "https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css" is in the cache already and will not be downloaded again  	[MsgId: MMSG-26655]
+Action.c(60): web_url("dev-boomq.pflb.ru_2") was successful, 0 body bytes, 0 header bytes  	[MsgId: MMSG-26386]
+Action.c(71): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+Action.c(71): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+Action.c(80): web_submit_data("login") started  	[MsgId: MMSG-26355]
+Action.c(80): web_submit_data("login") was successful, 0 body bytes, 1945 header bytes  	[MsgId: MMSG-26386]
+Action.c(95): web_add_auto_header("Authorization") started  	[MsgId: MMSG-26355]
+Action.c(95): Warning -26593: The header being added may cause unpredictable results when applied to all ensuing URLs. It is added anyway  	[MsgId: MWAR-26593]
+Action.c(95): web_add_auto_header("Authorization") highest severity level was "warning"  	[MsgId: MMSG-26391]
+Action.c(97): web_url("config.json") started  	[MsgId: MMSG-26355]
+Action.c(97): web_url("config.json") was successful, 285 body bytes, 267 header bytes  	[MsgId: MMSG-26386]
+Action.c(109): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(109): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(116): web_url("user") started  	[MsgId: MMSG-26355]
+Action.c(116): web_url("user") was successful, 175 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(126): web_url("modelSchema") started  	[MsgId: MMSG-26355]
+Action.c(126): web_url("modelSchema") was successful, 66848 body bytes, 427 header bytes  	[MsgId: MMSG-26386]
+Action.c(136): web_url("identityProvider") started  	[MsgId: MMSG-26355]
+Action.c(136): web_url("identityProvider") was successful, 2 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(146): web_url("team") started  	[MsgId: MMSG-26355]
+Action.c(146): web_url("team") was successful, 558 body bytes, 492 header bytes  	[MsgId: MMSG-26386]
+Action.c(158): web_reg_save_param_regexp started  	[MsgId: MMSG-26355]
+Action.c(158): Registering web_reg_save_param_regexp was successful  	[MsgId: MMSG-26390]
+Action.c(166): web_url("teamContext") started  	[MsgId: MMSG-26355]
+Action.c(166): web_url("teamContext") was successful, 295 body bytes, 2918 header bytes  	[MsgId: MMSG-26386]
+Action.c(177): web_add_auto_header("Authorization") started  	[MsgId: MMSG-26355]
+Action.c(177): Warning -26593: The header being added may cause unpredictable results when applied to all ensuing URLs. It is added anyway  	[MsgId: MWAR-26593]
+Action.c(177): web_add_auto_header("Authorization") highest severity level was "warning"  	[MsgId: MMSG-26391]
+Action.c(180): Notify: Transaction "UC_04_TR_01_login" ended with a "Pass" status (Duration: 7,0000 Wasted Time: 1,6240).
+Action.c(184): Notify: Transaction "UC_04_TR_02_Trend" started.
+Action.c(186): web_url("slaReportProfile") started  	[MsgId: MMSG-26355]
+Action.c(186): web_url("slaReportProfile") was successful, 2 body bytes, 427 header bytes  	[MsgId: MMSG-26386]
+Action.c(204): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(204): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(211): web_url("project") started  	[MsgId: MMSG-26355]
+Action.c(211): web_url("project") was successful, 843 body bytes, 427 header bytes  	[MsgId: MMSG-26386]
+Action.c(226): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(226): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(239): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(239): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(248): web_reg_save_param_json started  	[MsgId: MMSG-26355]
+Action.c(248): Registering web_reg_save_param_json was successful  	[MsgId: MMSG-26390]
+Action.c(257): web_url("test") started  	[MsgId: MMSG-26355]
+Action.c(257): Error -26631: HTTP Status-Code=400 (Bad Request) for "https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&size=50&projectId={test_id}&state=FINISHED,FAILED,CANCELED"  	[MsgId: MERR-26631]
+Action.c(257): Warning -35060: No matches were found for the specified query: "$.content[*].id"  	[MsgId: MWAR-35060]
+Action.c(257): Warning -35060: No matches were found for the specified query: "$..threadGroupName"  	[MsgId: MWAR-35060]
+Action.c(257): Warning -35060: No matches were found for the specified query: "$..transactionName"  	[MsgId: MWAR-35060]
+Action.c(257): web_url("test") highest severity level was "ERROR", 435 body bytes, 163 header bytes  	[MsgId: MMSG-26388]
+Action.c(257): Notify: Transaction "UC_04_TR_02_Trend" ended with a "Fail" status (Duration: 0,5225 Wasted Time: 0,0265).
+Action.c(257): Notify: Transaction "UC_04_TR_02_Trend" has 1 error message(s).
+Action.c(257): Notify: The 1st error message associated with transaction "UC_04_TR_02_Trend" is "Error -26631: HTTP Status-Code=400 (Bad Request) for "https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&size=50&projectId={test_id}&state=FINISHED,FAILED,CANCELED""
+Action.c(257): Notify: Transaction "UC_04_Global_Transaction" ended with a "Fail" status (Duration: 7,5528 Wasted Time: 1,6505).
+Action.c(257): Notify: Transaction "UC_04_Global_Transaction" has 1 error message(s).
+Action.c(257): Notify: The 1st error message associated with transaction "UC_04_Global_Transaction" is "Error -26631: HTTP Status-Code=400 (Bad Request) for "https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&size=50&projectId={test_id}&state=FINISHED,FAILED,CANCELED""
+Ending action Action.
+Ending iteration 1.
+Ending Vuser...
+Starting action vuser_end.
+Ending action vuser_end.
+Vuser Terminated.

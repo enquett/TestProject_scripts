@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Efim\Documents\newScripts\UC_05_Test_running
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\efim\documents\newscripts\uc_05_test_running\\logfile.log
+c:\users\efim\documents\newscripts\uc_05_test_running\\combined_UC_05_Test_running.c
+c:\users\efim\documents\newscripts\uc_05_test_running\\pre_cci.c

@@ -1,0 +1,18 @@
+HTTP/1.1 200 OK
+Cache-Control: no-store, no-cache
+Pragma: no-cache
+Content-Type: text/xml
+Content-Encoding: gzip
+Expires: Fri, 12 Sep 2025 17:41:20 GMT
+Vary: Accept-Encoding
+P3P: CP="DSP CUR OTPi IND OTRi ONL FIN"
+Referrer-Policy: strict-origin-when-cross-origin
+x-ms-route-info: C533_BAY
+x-ms-request-id: 7aace409-a487-4169-8cf0-d855074559a7
+PPServer: PPV: 30 H: PH1PEPF0001B805 V: 0
+X-Content-Type-Options: nosniff
+Strict-Transport-Security: max-age=31536000
+X-XSS-Protection: 1; mode=block
+Date: Fri, 12 Sep 2025 17:42:20 GMT
+Content-Length: 755
+

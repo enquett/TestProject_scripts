@@ -1,0 +1,4 @@
+"{"projectId":2516,"chartProfileList":[],"tableProfileList":[{"slaTypeList":[{"fromDate":21,"re"
+"strictionType":"AVERAGE","targetType":"TEST","toDate":39,"type":"GENERAL_SLA_TYPE"}],"valueTyp"
+"e":"VALUE"}],"testFilterExpressionList":[{"type":"TEST_ID_EXPRESSION","testIdList":[8212,8211]"
+"}]}"

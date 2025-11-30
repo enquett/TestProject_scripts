@@ -1,0 +1,16 @@
+POST https://login.live.com/ppsecure/GetUserKeyData.srf HTTP/1.1
+Pragma: no-cache
+Cache-Control: no-cache
+X-AFS-ClientInfo: platform=Windows; os=Windows NT; osVer=10.0.26100; app=Microsoft Edge; appVer=140.0.3485.66; appChannel=stable; appInstallationId=2036199217484197106; region=RU;
+Authorization: M.C533_SN1.0.U.CjX0s9fnLuW61LEtBsgxPwuxxi2sTp5F6tEtsFRCCx6iOOSnDS3ZlJmkofhtx3iXfCJqlT7eLb86X7gZYCsMgNPjZ9mEFniCmQ+Ef7OQnmag2r17jaHLKmYGBJAqaReydR5E6eks4Up8+XE12eCGq7J+J0sLzFkbGX9hWNT/hlqV+w+UnhfN1LfthTdeFMvZlur9JFLdKPnKUNGau9YjBvwAnXBoSzHSblJjCtO3oGI/o9y2qqDbz2QjTb+E6IVj/v0tQkU6sCQpYdxVCJRePnwoNM8x2gvLcP8dftvk+w5ePInOgiuSMz8iMYnHHi8QbqFZNAg80HGSO1OiPBoJ82f0LQ4qFmEF8r7oOEm6QQkrpiYXZpRGcfs9h3G2bA7K1jBsDILdjezQxewsyqIHbsOHMMwdDHwg6KA9mvBp9RIjRpcWNCkRp5pAGzajoqPK64iYCCqACrF5GkCK1ypJi4J3Jegmm1t06DSekIu6lJELVlQ91fsKgCzJq3jzHFNeZF2huSwHLkJ1q77QGGwWCmH6HgdCrv1sh5yxFRcGzroZdkZzViA5nWEAyqUoQTGQ12ilKBdsFfpDCIdHMGV7oAs=
+X-AFS-CV: 
+User-Agent: Chrome WIN 140.0.3485.66 (bdccd021a49ba32efc5369003ef2390f437d2cb6) channel(stable)
+Content-Type: application/octet-stream
+Sec-Fetch-Site: none
+Sec-Fetch-Mode: no-cors
+Sec-Fetch-Dest: empty
+Accept-Encoding: gzip, deflate, zstd
+Accept-Language: ru,en;q=0.9,en-GB;q=0.8,en-US;q=0.7
+Host: login.live.com
+Content-Length: 1309
+

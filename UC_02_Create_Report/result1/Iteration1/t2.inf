@@ -1,0 +1,18 @@
+[t2]
+FileName2=t1_1_main.css
+RawStepEndTime=1760121393560
+RequestBodyFile=t2_RequestBody.txt
+RawStepName=dev-boomq.pflb.ru_2
+ContentType=text/html
+URL1=https://dev-boomq.pflb.ru/
+URL2=https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css
+URL3=https://dev-boomq.pflb.ru/static/js/main.cddf1824.js
+ResponseHeaderFile=t2_ResponseHeader.txt
+SnapshotXmlFile=snapshot_2.xml
+RequestHeaderFile=t2_RequestHeader.txt
+SaveSnapshotResources=1
+RawStepStartTime=1760121393493
+Total=3
+StepName=Url: dev-boomq.pflb.ru_2
+FileName1=t2.html
+FileName3=t1_0_main.UNK

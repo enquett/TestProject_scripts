@@ -1,0 +1,2 @@
+"[{\"email\":\"mail@mail.ru\",\"id\":2013,\"permissionList\":[\"VIEW\",\"RUN\",\"EDIT\"],\"team"
+"Id\":\"22\",\"userDisplayName\":\"name\",\"userId\":1927,\"updateInviteExpiration\":true}]"

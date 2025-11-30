@@ -1,0 +1,2 @@
+"[{\"email\":\"mail@mail.ru\",\"permissionList\":[\"VIEW\",\"EDIT\",\"RUN\"],\"userDisplayName\""
+":\"name\"}]"

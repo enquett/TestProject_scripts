@@ -1,0 +1,11 @@
+[t2]
+FileName1=t2_selection.html
+URL1=https://arc.msn.com/v4/api/selection?placement=88000360&nct=1&fmt=json&ISU=0&AREF=0&APRIMB=0&ADEFAB=0&OPSYS=WIN10&locale=ru&country=RU&edgeid=2036199217484197106&ACHANNEL=4&ABUILD=140.0.7339.81&poptin=1&devosver=10.0.26100.6584&clr=esdk&UITHEME=light&EPCON=0&AMAJOR=140&AMINOR=0&ABLD=7339&APATCH=81
+Total=1
+ContentType=application/json
+SnapshotXmlFile=snapshot_2.xml
+RequestHeaderFile=t2_RequestHeader.txt
+RequestBodyFile=NONE
+ResponseHeaderFile=t2_ResponseHeader.txt
+[ProtocolInfo]
+ProtocolId=QTWeb

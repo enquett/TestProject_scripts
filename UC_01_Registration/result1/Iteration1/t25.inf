@@ -1,0 +1,18 @@
+[t25]
+FileName2=t24_3_main.css
+RawStepEndTime=1760123849334
+RequestBodyFile=t25_RequestBody.txt
+RawStepName=user_3
+ContentType=application/json
+URL1=https://dev-boomq.pflb.ru/auth-srv/user
+URL2=https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css
+URL3=https://dev-boomq.pflb.ru/static/js/main.cddf1824.js
+ResponseHeaderFile=t25_ResponseHeader.txt
+SnapshotXmlFile=snapshot_20.xml
+RequestHeaderFile=t25_RequestHeader.txt
+SaveSnapshotResources=1
+RawStepStartTime=1760123849162
+Total=3
+StepName=Custom Request: user_3
+FileName1=t25.json
+FileName3=t24_2_main.UNK

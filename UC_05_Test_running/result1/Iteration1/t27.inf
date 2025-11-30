@@ -1,0 +1,20 @@
+[t27]
+FileName2=t22_2_v_3581.xml
+RawStepEndTime=1760121414441
+FileName4=t1_0_main.UNK
+RequestBodyFile=t27_RequestBody.txt
+RawStepName=test_3
+ContentType=application/json
+URL1=https://dev-boomq.pflb.ru/test-srv/test?sort=createDate,desc&displayState=INITIALIZATION,WAITING,RUNNING,TEST_STOPPING
+URL2=https://dev-boomq.pflb.ru/minio/boomq/boomq/teams/22/projects/2533/v_3581.yaml?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAIOSFODNN7EXAMPLE/20250914/us-east-1/s3/aws4_request&X-Amz-Date=20250914T160204Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&X-Amz-Signature=79daab14e942fb457a52474c90678f3caa4262916be31e630f737184d53a76c8
+URL3=https://dev-boomq.pflb.ru/static/css/main.64a4c65b.css
+ResponseHeaderFile=t27_ResponseHeader.txt
+URL4=https://dev-boomq.pflb.ru/static/js/main.cddf1824.js
+SnapshotXmlFile=snapshot_22.xml
+RequestHeaderFile=t27_RequestHeader.txt
+SaveSnapshotResources=1
+RawStepStartTime=1760121414348
+Total=4
+StepName=Url: test_3
+FileName1=t27.json
+FileName3=t1_1_main.css

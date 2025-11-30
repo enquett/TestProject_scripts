@@ -1,0 +1,9 @@
+-+
+-DCCI
+-D_IDA_XL
+-DWINNT
+-IC:\Users\Efim\Documents\newScripts\UC_01_Registration
+-IC:\Program Files (x86)\Micro Focus\LoadRunner\include
+-ec:\users\efim\documents\newscripts\uc_01_registration\\logfile.log
+c:\users\efim\documents\newscripts\uc_01_registration\\combined_WebHttpHtml1.c
+c:\users\efim\documents\newscripts\uc_01_registration\\pre_cci.c

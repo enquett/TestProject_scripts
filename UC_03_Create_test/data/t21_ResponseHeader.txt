@@ -1,0 +1,15 @@
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sun, 14 Sep 2025 12:55:46 GMT
+Content-Type: application/octet-stream
+Content-Length: 3873
+Connection: keep-alive
+Accept-Ranges: bytes
+Content-Security-Policy: block-all-mixed-content
+ETag: "99074d4ea76be1c32b43e41b32b585af"
+Last-Modified: Sun, 14 Sep 2025 12:50:55 GMT
+Vary: Origin
+X-Amz-Request-Id: 186527656EFB5CAE
+X-Xss-Protection: 1; mode=block
+Strict-Transport-Security: max-age=86400;
+

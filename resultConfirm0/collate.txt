@@ -1,0 +1,5 @@
+[Diagnostics]
+Status=-1
+[Collate Recovery]
+Scenario=C:\Users\Efim\Documents\Controller\scenario\Scenario5.lrs
+Completed=0
